@@ -1,0 +1,130 @@
+============================================================
+Concurrent user experiment
+============================================================
+Slurm Job ID:       58847131
+Host:               host1266.jc.rl.ac.uk
+Number of users:    48
+Slice:              100
+Threads per user:   30
+CPUs allocated:     1
+Experiment dir:     /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48
+Start time:         Mon Oct 12 11:52:45 BST 2026
+============================================================
+
+Launching 48 concurrent users...
+
+Launching user 1/48
+Launching user 2/48
+Launching user 3/48
+Launching user 4/48
+Launching user 5/48
+Launching user 6/48
+Launching user 7/48
+Launching user 8/48
+Launching user 9/48
+Launching user 10/48
+Launching user 11/48
+Launching user 12/48
+Launching user 13/48
+Launching user 14/48
+Launching user 15/48
+Launching user 16/48
+Launching user 17/48
+Launching user 18/48
+Launching user 19/48
+Launching user 20/48
+Launching user 21/48
+Launching user 22/48
+Launching user 23/48
+Launching user 24/48
+Launching user 25/48
+Launching user 26/48
+Launching user 27/48
+Launching user 28/48
+Launching user 29/48
+Launching user 30/48
+Launching user 31/48
+Launching user 32/48
+Launching user 33/48
+Launching user 34/48
+Launching user 35/48
+Launching user 36/48
+Launching user 37/48
+Launching user 38/48
+Launching user 39/48
+Launching user 40/48
+Launching user 41/48
+Launching user 42/48
+Launching user 43/48
+Launching user 44/48
+Launching user 45/48
+Launching user 46/48
+Launching user 47/48
+Launching user 48/48
+
+All 48 users have been launched.
+Waiting for all users to finish...
+
+
+============================================================
+Experiment complete
+============================================================
+Slurm Job ID:       58847131
+Number of users:    48
+Slice:              100
+Threads per user:   30
+Failed processes:   0
+Experiment dir:
+/home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48
+End time:           Mon Oct 12 11:53:04 BST 2026
+============================================================
+
+Result files:
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_1.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_10.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_11.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_12.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_13.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_14.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_15.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_16.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_17.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_18.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_19.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_2.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_20.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_21.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_22.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_23.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_24.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_25.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_26.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_27.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_28.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_29.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_3.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_30.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_31.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_32.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_33.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_34.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_35.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_36.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_37.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_38.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_39.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:52 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_4.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_40.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_41.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_42.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_43.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:52 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_44.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_45.csv
+-rw-r--r-- 1 varsiha users 166 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_46.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_47.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_48.csv
+-rw-r--r-- 1 varsiha users 168 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_5.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_6.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_7.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_8.csv
+-rw-r--r-- 1 varsiha users 167 Oct 12 11:53 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58847131_users_48/user_9.csv

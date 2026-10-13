@@ -1,0 +1,36 @@
+============================================================
+Concurrent user experiment
+============================================================
+Slurm Job ID:       58790262
+Host:               host1266.jc.rl.ac.uk
+Number of users:    1
+Slice:              100
+Threads per user:   30
+CPUs allocated:     1
+Experiment dir:     /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58790262_users_1
+Start time:         Mon Oct 12 10:33:25 BST 2026
+============================================================
+
+Launching 1 concurrent users...
+
+Launching user 1/1
+
+All 1 users have been launched.
+Waiting for all users to finish...
+
+
+============================================================
+Experiment complete
+============================================================
+Slurm Job ID:       58790262
+Number of users:    1
+Slice:              100
+Threads per user:   30
+Failed processes:   0
+Experiment dir:
+/home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58790262_users_1
+End time:           Mon Oct 12 10:33:29 BST 2026
+============================================================
+
+Result files:
+-rw-r--r-- 1 varsiha users 167 Oct 12 10:33 /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-concurrent-test/job_58790262_users_1/user_1.csv
