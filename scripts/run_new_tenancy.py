@@ -3,16 +3,16 @@ import numpy as np
 import sys
 from activestorage.active import Active
 import argparse
+from time import perf_counter
 
 S3_BUCKET = "bnl"
 
-def test_s3_file(filename, variable, sample_slice):
+def test_s3_file(filename, variable, slice, maxThreads):
     """
     Run the test with parameterized file, variable, and slicing via s3
     """
     storage_options = {
-        'key': "f2d55c6dcfc7618b2c34e00b58df3cef",
-        'secret': "$/'#M{0{/4rVhp%n^(XeX$q@y#&(NM3W1->~N.Q6VP.5[@bLpi='nt]AfH)>78pT",
+        "anon": True,
         'client_kwargs': {'endpoint_url': "https://uor-aces-o.s3-ext.jc.rl.ac.uk"},  # final proxy
     }
 
@@ -32,15 +32,18 @@ def test_s3_file(filename, variable, sample_slice):
         interface_type="s3",
         storage_options=storage_options,
         active_storage_url=active_storage_url,
-        option_disable_chunk_cache=False
     )
 
     active._version = 2
-    active._method = "min"
-
-    result = active[sample_slice]
+    active._method = "max"
+    active._max_threads = maxThreads
+    start_time = perf_counter()
+    result = active[slice:slice+100,0:85,0:144,0:192]
+    end_time = perf_counter()
+    time_elapsed = end_time - start_time
+    print("Time elapsed: ",time_elapsed)
     #result = active.mean(axis=(1,2))[sample_slice]
-    print("Confirm slice is", sample_slice)   
+    print("Confirm slice is", slice)   
     print("Result is", result)
     return result
 
@@ -50,16 +53,23 @@ def test_https_file(maxThreads, slice):
     Run the test with parameterized file, variable, and slicing via https
     """
     active_storage_url = "https://reductionist.jasmin.ac.uk/"
-    #test_file_uri = "https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc"
-    test_file_uri = "https://gws-access.jasmin.ac.uk/public/canari/varsiha/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc"
-    active = Active(test_file_uri, ncvar="cl",  active_storage_url=active_storage_url, option_disable_chunk_cache=True)
+    
+    test_file_uri = "https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc"
+    #test_file_uri="https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/CMIP/MOHC/HadGEM3-GC31-LL/piControl/r1i1p1f1/Amon/ta/gn/v20190628/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc"
+    
+    active = Active(test_file_uri, ncvar="cl",  active_storage_url=active_storage_url)
     active._version = 2
-    active._method = "min"
+    active._method = "max"
     active._max_threads = maxThreads
   
     #result = active[0:40, 0:1920, 0:30, 0:30][0]
     #dataset cl: 600, 85, 144, 192
-    result = active[slice:slice+20,:,:,:]#0:600,0:85,0:144,0:192]
+    start_time = perf_counter()
+    result = active[slice:slice+100,0:85,0:144,0:192]
+    #result = active[slice:slice+100,0:19,0:144,0:192]
+    end_time = perf_counter()
+    time_elapsed = end_time - start_time
+    print("Time elapsed: ",time_elapsed)
     print(result)
 
     return result
@@ -112,5 +122,6 @@ if __name__ == "__main__":
 
     print(args.maxThreads[0], args.slice[0])
 
-
     test_https_file(args.maxThreads[0], args.slice[0])
+    #test_s3_file("ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc", "ta", args.slice[0], args.maxThreads[0])
+    #test_s3_file("cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc", "cl", args.slice[0], args.maxThreads[0])

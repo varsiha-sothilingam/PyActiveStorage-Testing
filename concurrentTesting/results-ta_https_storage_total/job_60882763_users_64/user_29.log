@@ -1,0 +1,185 @@
+[User 29] Ready at 1792492485.083095695
+[User 29] RELEASED at 1792492485.341790370
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/CMIP/MOHC/HadGEM3-GC31-LL/piControl/r1i1p1f1/Amon/ta/gn/v20190628/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Loaded dataset <HDF5 dataset "ta": shape (1200, 19, 144, 192), type "float32">
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Response payload is not completed: <ContentLengthError: 400, message='Not enough data to satisfy content length header.'>
+Traceback (most recent call last):
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client_proto.py", line 144, in connection_lost
+    uncompleted = self._parser.feed_eof()
+  File "aiohttp/_http_parser.pyx", line 546, in aiohttp._http_parser.HttpParser.feed_eof
+aiohttp.http_exceptions.ContentLengthError: 400, message:
+  Not enough data to satisfy content length header.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 127, in <module>
+    test_https_file(args.maxThreads[0], args.slice[0])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 71, in test_https_file
+    result = active[slice:slice+100,0:19,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 338, in __getitem__
+    return self._get_selection(index)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 473, in _get_selection
+    return self._from_storage(ds, indexer, array._chunks, out_shape, dtype,
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              compressor, filters, drop_axes, self._axis)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 577, in _from_storage
+    result, count, out_selection = future.result()
+                                   ~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 780, in _process_chunk
+    tmp, count = reduce_chunk(self.filename,
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+                              offset,
+                              ^^^^^^^
+    ...<8 lines>...
+                              axis,
+                              ^^^^^
+                              method=self.method)
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 67, in reduce_chunk
+    chunk = read_block(open_file, offset, size)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 160, in read_block
+    data = open_file.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/spec.py", line 2125, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/caching.py", line 517, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 118, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 103, in sync
+    raise return_result
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 718, in async_fetch_range
+    out = await r.read()
+          ^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 693, in read
+    self._body = await self.content.read()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/streams.py", line 446, in read
+    block = await self.readany()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/streams.py", line 468, in readany
+    await self._wait("readany")
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/streams.py", line 372, in _wait
+    await waiter
+aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <ContentLengthError: 400, message='Not enough data to satisfy content length header.'>
+[User 29] Finished at 1792492564.303941651
+[User 29] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-ta_https_storage_total/job_60882763_users_64/user_29.csv

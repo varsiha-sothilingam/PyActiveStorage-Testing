@@ -1,0 +1,1034 @@
+[User 12] Ready at 1792661758.020666061
+[User 12] RELEASED at 1792661758.886331970
+30 100
+S3 Test file path: bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Target Variable: cl
+Dataset loaded from S3 with s3fs and Pyfive: bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc (7.9,4.0)
+Loaded dataset <HDF5 dataset "cl": shape (600, 85, 144, 192), type "float32">
+Time to reduce s3 chunk locally:  3.399204980000036
+Time to reduce s3 chunk locally:  0.002035093000017696
+Time to reduce s3 chunk locally:  0.0014156579999848873
+Time to reduce s3 chunk locally:  3.408307513000011
+Time to reduce s3 chunk locally:  0.006066760000010163
+Time to reduce s3 chunk locally:  0.004850612999973691
+Time to reduce s3 chunk locally:  0.005539494000004197
+Time to reduce s3 chunk locally:  0.0017051739999942583
+Time to reduce s3 chunk locally:  0.004179719999967801
+Time to reduce s3 chunk locally:  0.0020893039999805296
+Time to reduce s3 chunk locally:  0.002168544000028305
+Time to reduce s3 chunk locally:  0.0022063119999984337
+Time to reduce s3 chunk locally:  0.006646675000013147
+Time to reduce s3 chunk locally:  0.0069223610000221925
+Time to reduce s3 chunk locally:  3.428181669999958
+Time to reduce s3 chunk locally:  0.001549599999975726
+Time to reduce s3 chunk locally:  0.006742088999999396
+Time to reduce s3 chunk locally:  0.006682238999985657
+Time to reduce s3 chunk locally:  0.004487765000021682
+Time to reduce s3 chunk locally:  0.0024261940000087634
+Time to reduce s3 chunk locally:  0.002742840999985674
+Time to reduce s3 chunk locally:  3.442165674000023
+Time to reduce s3 chunk locally:  0.00533667700000251
+Time to reduce s3 chunk locally:  0.005974390999995194
+Time to reduce s3 chunk locally:  0.0030601500000102533
+Time to reduce s3 chunk locally:  0.006213982000019769
+Time to reduce s3 chunk locally:  0.003335246000006009
+Time to reduce s3 chunk locally:  0.006949773000030746
+Time to reduce s3 chunk locally:  0.003449507999960133
+Time to reduce s3 chunk locally:  0.0041365350000432954
+Time to reduce s3 chunk locally:  0.005567164999945362
+Time to reduce s3 chunk locally:  0.005235826000046018
+Time to reduce s3 chunk locally:  0.005668748999994477
+Time to reduce s3 chunk locally:  0.005744543999981033
+Time to reduce s3 chunk locally:  0.003328174999978728
+Time to reduce s3 chunk locally:  0.003683019999982662
+Time to reduce s3 chunk locally:  0.003582639000001109
+Time to reduce s3 chunk locally:  0.003881691000003684
+Time to reduce s3 chunk locally:  3.4603067730000134
+Time to reduce s3 chunk locally:  0.00626071299996056
+Time to reduce s3 chunk locally:  0.0073971279999796025
+Time to reduce s3 chunk locally:  0.006939498000008371
+Time to reduce s3 chunk locally:  0.007077535999997053
+Time to reduce s3 chunk locally:  0.0034616259999893373
+Time to reduce s3 chunk locally:  0.0032638280000014674
+Time to reduce s3 chunk locally:  0.0031344420000323225
+Time to reduce s3 chunk locally:  0.0035119419999887214
+Time to reduce s3 chunk locally:  0.0038325259999965056
+Time to reduce s3 chunk locally:  0.0028096620000042094
+Time to reduce s3 chunk locally:  0.0021491150000088055
+Time to reduce s3 chunk locally:  0.007004024999957892
+Time to reduce s3 chunk locally:  0.007622939999976097
+Time to reduce s3 chunk locally:  0.007686545000012757
+Time to reduce s3 chunk locally:  0.004817592999984299
+Time to reduce s3 chunk locally:  0.004978876999985005
+Time to reduce s3 chunk locally:  0.0014020970000387933
+Time to reduce s3 chunk locally:  0.005013639999958741
+Time to reduce s3 chunk locally:  0.004216867000025104
+Time to reduce s3 chunk locally:  0.006831624000028569
+Time to reduce s3 chunk locally:  0.006806316999984574
+Time to reduce s3 chunk locally:  3.4766914019999717
+Time to reduce s3 chunk locally:  0.008904034000011052
+Time to reduce s3 chunk locally:  0.005656510999983766
+Time to reduce s3 chunk locally:  0.007506843999976809
+Time to reduce s3 chunk locally:  0.005354504000024463
+Time to reduce s3 chunk locally:  0.007401856000001317
+Time to reduce s3 chunk locally:  0.0063800830000104725
+Time to reduce s3 chunk locally:  0.008217777000027127
+Time to reduce s3 chunk locally:  3.488562084000023
+Time to reduce s3 chunk locally:  0.008332920999976068
+Time to reduce s3 chunk locally:  0.0032496059999971294
+Time to reduce s3 chunk locally:  0.004376297000021623
+Time to reduce s3 chunk locally:  0.003760967999994591
+Time to reduce s3 chunk locally:  0.008193971000025613
+Time to reduce s3 chunk locally:  0.005632032999983494
+Time to reduce s3 chunk locally:  0.008779845999981717
+Time to reduce s3 chunk locally:  0.006018616999995174
+Time to reduce s3 chunk locally:  0.006090955999979997
+Time to reduce s3 chunk locally:  0.008755529000040951
+Time to reduce s3 chunk locally:  0.008718032999979641
+Time to reduce s3 chunk locally:  0.0022252200000139055
+Time to reduce s3 chunk locally:  0.003377480000040123
+Time to reduce s3 chunk locally:  0.0033156559999838464
+Time to reduce s3 chunk locally:  0.007640035000008538
+Time to reduce s3 chunk locally:  0.00793113499997844
+Time to reduce s3 chunk locally:  0.008742460000007668
+Time to reduce s3 chunk locally:  0.008047200000021348
+Time to reduce s3 chunk locally:  0.011736950999988949
+Time to reduce s3 chunk locally:  3.5149401900000043
+Time to reduce s3 chunk locally:  3.5272850690000155
+Time to reduce s3 chunk locally:  5.007229852999956
+Time to reduce s3 chunk locally:  5.290261954000016
+Time to reduce s3 chunk locally:  0.0045043210000130784
+Time to reduce s3 chunk locally:  0.004678724000029888
+Time to reduce s3 chunk locally:  16.860826152999948
+Time to reduce s3 chunk locally:  23.659938342999965
+Time to reduce s3 chunk locally:  23.675991531000022
+Time to reduce s3 chunk locally:  23.689017718000002
+Time to reduce s3 chunk locally:  23.707407633000003
+Time to reduce s3 chunk locally:  23.721763588999977
+Time to reduce s3 chunk locally:  20.23329263200003
+Time to reduce s3 chunk locally:  0.004648489000032896
+Time to reduce s3 chunk locally:  0.0034915020000312325
+Time to reduce s3 chunk locally:  0.001896383000030255
+Time to reduce s3 chunk locally:  0.0018247159999873475
+Time to reduce s3 chunk locally:  0.0015415679999932763
+Time to reduce s3 chunk locally:  0.0014765199999828837
+Time to reduce s3 chunk locally:  0.0041122289999862005
+Time to reduce s3 chunk locally:  0.0037311840000029406
+Time to reduce s3 chunk locally:  0.003847739000036654
+Time to reduce s3 chunk locally:  0.0037829319999787003
+Time to reduce s3 chunk locally:  0.001548366999998052
+Time to reduce s3 chunk locally:  0.0015611670000339473
+Time to reduce s3 chunk locally:  0.0014834089999453681
+Time to reduce s3 chunk locally:  0.0015572909999832518
+Time to reduce s3 chunk locally:  0.0038606479999998555
+Time to reduce s3 chunk locally:  0.004917814999998882
+Time to reduce s3 chunk locally:  23.79022297099999
+Time to reduce s3 chunk locally:  23.832607714000005
+Time to reduce s3 chunk locally:  24.076115180000045
+Time to reduce s3 chunk locally:  25.53301925599999
+Time to reduce s3 chunk locally:  25.54836045899998
+Time to reduce s3 chunk locally:  26.990668448000008
+Time to reduce s3 chunk locally:  27.231493091999994
+Time to reduce s3 chunk locally:  24.76662228700002
+Time to reduce s3 chunk locally:  0.004080891999990399
+Time to reduce s3 chunk locally:  0.004129885999986982
+Time to reduce s3 chunk locally:  0.0014132739999581645
+Time to reduce s3 chunk locally:  0.0013817259999768794
+Time to reduce s3 chunk locally:  0.001803112000004603
+Time to reduce s3 chunk locally:  0.0016043419999505204
+Time to reduce s3 chunk locally:  0.0036894999999503852
+Time to reduce s3 chunk locally:  0.0037910839999995005
+Time to reduce s3 chunk locally:  0.004188313999975435
+Time to reduce s3 chunk locally:  0.004020889999992505
+Time to reduce s3 chunk locally:  0.0013948659999982738
+Time to reduce s3 chunk locally:  0.0013980209999999715
+Time to reduce s3 chunk locally:  0.001747027000021717
+Time to reduce s3 chunk locally:  0.0018942799999877025
+Time to reduce s3 chunk locally:  0.0036258640000141895
+Time to reduce s3 chunk locally:  0.0037814099999877726
+Time to reduce s3 chunk locally:  0.004330609000021468
+Time to reduce s3 chunk locally:  0.004169676000003619
+Time to reduce s3 chunk locally:  0.0015563899999619935
+Time to reduce s3 chunk locally:  0.0014052619999915805
+Time to reduce s3 chunk locally:  0.0015930949999756194
+Time to reduce s3 chunk locally:  0.001633075999961875
+Time to reduce s3 chunk locally:  0.003424260000031154
+Time to reduce s3 chunk locally:  0.003681087999950705
+Time to reduce s3 chunk locally:  0.004165829000044141
+Time to reduce s3 chunk locally:  0.004064105999987078
+Time to reduce s3 chunk locally:  0.0013920220000045447
+Time to reduce s3 chunk locally:  0.0014182809999851997
+Time to reduce s3 chunk locally:  0.0015307319999919855
+Time to reduce s3 chunk locally:  0.0013711800000351104
+Time to reduce s3 chunk locally:  0.0031321289999937107
+Time to reduce s3 chunk locally:  0.0034885270000017954
+Time to reduce s3 chunk locally:  0.004135373999986314
+Time to reduce s3 chunk locally:  0.003803001999983735
+Time to reduce s3 chunk locally:  0.0013488569999822175
+Time to reduce s3 chunk locally:  0.0013602139999875362
+Time to reduce s3 chunk locally:  0.0012923720000230787
+Time to reduce s3 chunk locally:  0.001275345000010475
+Time to reduce s3 chunk locally:  0.0032300569999961226
+Time to reduce s3 chunk locally:  0.003425392000053762
+Time to reduce s3 chunk locally:  0.003384960999994746
+Time to reduce s3 chunk locally:  0.003710903000012422
+Time to reduce s3 chunk locally:  0.0016777729999830626
+Time to reduce s3 chunk locally:  0.0016948389999811297
+Time to reduce s3 chunk locally:  0.0013634690000117189
+Time to reduce s3 chunk locally:  0.0013386009999862836
+Time to reduce s3 chunk locally:  0.003675979999968604
+Time to reduce s3 chunk locally:  0.003824494000014056
+Time to reduce s3 chunk locally:  0.003486124000005475
+Time to reduce s3 chunk locally:  0.0034660639999515297
+Time to reduce s3 chunk locally:  0.0017233120000241797
+Time to reduce s3 chunk locally:  0.0018059569999877567
+Time to reduce s3 chunk locally:  0.0013863529999866842
+Time to reduce s3 chunk locally:  0.0013541349999854901
+Time to reduce s3 chunk locally:  0.004023946000017986
+Time to reduce s3 chunk locally:  0.0040146019999838245
+Time to reduce s3 chunk locally:  0.004133449999983441
+Time to reduce s3 chunk locally:  0.003855191000013747
+Time to reduce s3 chunk locally:  0.001687037000010605
+Time to reduce s3 chunk locally:  0.0017507130000353754
+Time to reduce s3 chunk locally:  26.171686778000037
+Time to reduce s3 chunk locally:  34.544393997999975
+Time to reduce s3 chunk locally:  0.0042407330000173715
+Time to reduce s3 chunk locally:  41.512084883
+Time to reduce s3 chunk locally:  41.58016952500003
+Time to reduce s3 chunk locally:  17.93715326399996
+Time to reduce s3 chunk locally:  0.0021090490000119644
+Time to reduce s3 chunk locally:  0.0018690149999542882
+Time to reduce s3 chunk locally:  41.62476586700001
+Time to reduce s3 chunk locally:  41.66677389800003
+Time to reduce s3 chunk locally:  41.67178138899999
+Time to reduce s3 chunk locally:  41.790589176000026
+Time to reduce s3 chunk locally:  38.42811268999998
+Time to reduce s3 chunk locally:  41.10063783100003
+Time to reduce s3 chunk locally:  44.533649155000035
+Time to reduce s3 chunk locally:  49.417737526999986
+Time to reduce s3 chunk locally:  30.529302648999987
+Time to reduce s3 chunk locally:  33.44906034899998
+Time to reduce s3 chunk locally:  0.004178428999978223
+Time to reduce s3 chunk locally:  0.00430227500004321
+Time to reduce s3 chunk locally:  0.003971185000011701
+Time to reduce s3 chunk locally:  0.0034012049999887495
+Time to reduce s3 chunk locally:  0.0015529450000144607
+Time to reduce s3 chunk locally:  0.0014606850000404847
+Time to reduce s3 chunk locally:  0.0013929830000165566
+Time to reduce s3 chunk locally:  0.0014620979999904193
+Time to reduce s3 chunk locally:  0.004055042000004505
+Time to reduce s3 chunk locally:  0.0039684719999968365
+Time to reduce s3 chunk locally:  0.00346603299999515
+Time to reduce s3 chunk locally:  0.003774097999951209
+Time to reduce s3 chunk locally:  0.0014328629999909026
+Time to reduce s3 chunk locally:  0.0014206439999497888
+Time to reduce s3 chunk locally:  36.144697957999995
+Time to reduce s3 chunk locally:  36.20067769799999
+Time to reduce s3 chunk locally:  54.89681517899999
+Time to reduce s3 chunk locally:  54.60655885099999
+Time to reduce s3 chunk locally:  56.39288999600001
+Time to reduce s3 chunk locally:  43.07320739700003
+Time to reduce s3 chunk locally:  36.31491
+Time to reduce s3 chunk locally:  43.33960430900004
+Time to reduce s3 chunk locally:  0.0018112950000386263
+Time to reduce s3 chunk locally:  0.0016159699999889199
+Time to reduce s3 chunk locally:  0.0036674770000217904
+Time to reduce s3 chunk locally:  0.003758023999978377
+Time to reduce s3 chunk locally:  0.004025117999958638
+Time to reduce s3 chunk locally:  0.004038997999998628
+Time to reduce s3 chunk locally:  0.0013697080000270034
+Time to reduce s3 chunk locally:  0.0013676149999923837
+Time to reduce s3 chunk locally:  0.0018696329999556838
+Time to reduce s3 chunk locally:  0.0015681979999726536
+Time to reduce s3 chunk locally:  0.003051097000025038
+Time to reduce s3 chunk locally:  0.003924264999966454
+Time to reduce s3 chunk locally:  0.0040919179999718835
+Time to reduce s3 chunk locally:  0.004070215000012922
+Time to reduce s3 chunk locally:  0.001376278000009279
+Time to reduce s3 chunk locally:  0.0014103589999763244
+Time to reduce s3 chunk locally:  0.0013190810000196507
+Time to reduce s3 chunk locally:  0.0012499169999955484
+Time to reduce s3 chunk locally:  0.0032352149999610447
+Time to reduce s3 chunk locally:  0.0036066060000052858
+Time to reduce s3 chunk locally:  0.004183916999977555
+Time to reduce s3 chunk locally:  0.004090877000010096
+Time to reduce s3 chunk locally:  0.0013523719999852801
+Time to reduce s3 chunk locally:  0.0013955469999586967
+Time to reduce s3 chunk locally:  0.0013089960000343126
+Time to reduce s3 chunk locally:  0.001273422999986451
+Time to reduce s3 chunk locally:  0.003502478000029896
+Time to reduce s3 chunk locally:  0.003558272000020679
+Time to reduce s3 chunk locally:  0.004090165999969031
+Time to reduce s3 chunk locally:  0.0038715860000024804
+Time to reduce s3 chunk locally:  0.0013885970000160341
+Time to reduce s3 chunk locally:  0.0013760669999669517
+Time to reduce s3 chunk locally:  0.0013379499999928157
+Time to reduce s3 chunk locally:  0.0013384810000047764
+Time to reduce s3 chunk locally:  0.003837464000014279
+Time to reduce s3 chunk locally:  0.003551782999977604
+Time to reduce s3 chunk locally:  0.0037864370000306735
+Time to reduce s3 chunk locally:  0.003657381999971676
+Time to reduce s3 chunk locally:  0.0018426720000093155
+Time to reduce s3 chunk locally:  0.0018657669999697646
+Time to reduce s3 chunk locally:  0.0013672540000015942
+Time to reduce s3 chunk locally:  0.0014914610000005268
+Time to reduce s3 chunk locally:  0.004141553000010845
+Time to reduce s3 chunk locally:  0.003729721000013342
+Time to reduce s3 chunk locally:  0.0037773330000163696
+Time to reduce s3 chunk locally:  0.0037577540000484078
+Time to reduce s3 chunk locally:  0.0018015300000229217
+Time to reduce s3 chunk locally:  0.001780578999955651
+Time to reduce s3 chunk locally:  0.0013926920000244536
+Time to reduce s3 chunk locally:  0.0013664929999777087
+Time to reduce s3 chunk locally:  0.0044067129999803
+Time to reduce s3 chunk locally:  0.004029504000016004
+Time to reduce s3 chunk locally:  0.004169936000039343
+Time to reduce s3 chunk locally:  0.003336767999996937
+Time to reduce s3 chunk locally:  0.0018177650000552603
+Time to reduce s3 chunk locally:  0.0018381259999955546
+Time to reduce s3 chunk locally:  0.001424740999993901
+Time to reduce s3 chunk locally:  0.0014466639999568542
+Time to reduce s3 chunk locally:  0.004117817000008017
+Time to reduce s3 chunk locally:  0.004026448999979948
+Time to reduce s3 chunk locally:  0.00422085299999253
+Time to reduce s3 chunk locally:  0.0034363789999929395
+Time to reduce s3 chunk locally:  0.0016778140000042185
+Time to reduce s3 chunk locally:  0.0016980340000145588
+Time to reduce s3 chunk locally:  56.57872035600002
+Time to reduce s3 chunk locally:  56.752788159999966
+Time to reduce s3 chunk locally:  56.81239253399997
+Time to reduce s3 chunk locally:  41.74356284200002
+Time to reduce s3 chunk locally:  58.24585879099999
+Time to reduce s3 chunk locally:  58.244659721000005
+Time to reduce s3 chunk locally:  23.96212695500003
+Time to reduce s3 chunk locally:  0.0018905940000308874
+Time to reduce s3 chunk locally:  0.0014181809999627148
+Time to reduce s3 chunk locally:  0.0014381110000272201
+Time to reduce s3 chunk locally:  0.004532763000042905
+Time to reduce s3 chunk locally:  0.003914960999964023
+Time to reduce s3 chunk locally:  0.003526384999986476
+Time to reduce s3 chunk locally:  0.0034729230000039024
+Time to reduce s3 chunk locally:  0.001618003000032786
+Time to reduce s3 chunk locally:  0.0016095099999802187
+Time to reduce s3 chunk locally:  0.0013846200000102726
+Time to reduce s3 chunk locally:  0.0014121319999844673
+Time to reduce s3 chunk locally:  0.00399151599998504
+Time to reduce s3 chunk locally:  0.003847368999970513
+Time to reduce s3 chunk locally:  0.0037815089999639895
+Time to reduce s3 chunk locally:  0.0034110400000031404
+Time to reduce s3 chunk locally:  0.0013678349999963757
+Time to reduce s3 chunk locally:  0.0013232379999976729
+Time to reduce s3 chunk locally:  0.0013542240000106176
+Time to reduce s3 chunk locally:  0.0015779429999724925
+Time to reduce s3 chunk locally:  0.003804863999960162
+Time to reduce s3 chunk locally:  0.003839486999993369
+Time to reduce s3 chunk locally:  0.004023644999961107
+Time to reduce s3 chunk locally:  0.004040470000006735
+Time to reduce s3 chunk locally:  0.0016001760000108334
+Time to reduce s3 chunk locally:  0.0013848309999957564
+Time to reduce s3 chunk locally:  56.91612871699999
+Time to reduce s3 chunk locally:  56.69715588499997
+Time to reduce s3 chunk locally:  55.51711973099998
+Time to reduce s3 chunk locally:  58.51508266299993
+Time to reduce s3 chunk locally:  59.547418926000034
+Time to reduce s3 chunk locally:  59.57706830700005
+Time to reduce s3 chunk locally:  59.57808576899993
+Time to reduce s3 chunk locally:  59.473601933
+Time to reduce s3 chunk locally:  65.25165394700002
+Time to reduce s3 chunk locally:  65.34190827600003
+Time to reduce s3 chunk locally:  72.86268826799994
+Time to reduce s3 chunk locally:  75.53936877800004
+Time to reduce s3 chunk locally:  69.45209767099993
+Time to reduce s3 chunk locally:  59.38906338300001
+Time to reduce s3 chunk locally:  68.94606584399997
+Time to reduce s3 chunk locally:  65.99839103399995
+Time to reduce s3 chunk locally:  63.50519050200006
+Time to reduce s3 chunk locally:  63.50000035099998
+Time to reduce s3 chunk locally:  72.553095112
+Time to reduce s3 chunk locally:  72.33004683899998
+Time to reduce s3 chunk locally:  74.414726707
+Time to reduce s3 chunk locally:  61.20423028199997
+Time to reduce s3 chunk locally:  0.0014875169999868376
+Time to reduce s3 chunk locally:  0.0014586739999913334
+Time to reduce s3 chunk locally:  0.0014013469999554218
+Time to reduce s3 chunk locally:  0.0012928239999610014
+Time to reduce s3 chunk locally:  0.003611556999999266
+Time to reduce s3 chunk locally:  0.0036054370000329072
+Time to reduce s3 chunk locally:  0.004134466999971664
+Time to reduce s3 chunk locally:  0.003859511999962706
+Time to reduce s3 chunk locally:  0.0014108520000490898
+Time to reduce s3 chunk locally:  0.0014248329999873022
+Time to reduce s3 chunk locally:  0.001573216999986471
+Time to reduce s3 chunk locally:  0.0013984629999868048
+Time to reduce s3 chunk locally:  0.004061225999976159
+Time to reduce s3 chunk locally:  0.003770897999970657
+Time to reduce s3 chunk locally:  0.0038449489999266007
+Time to reduce s3 chunk locally:  0.0037905169999703503
+Time to reduce s3 chunk locally:  0.0018097649999617715
+Time to reduce s3 chunk locally:  0.0017129279999608116
+Time to reduce s3 chunk locally:  0.0013582829999450041
+Time to reduce s3 chunk locally:  0.0013337049999790906
+Time to reduce s3 chunk locally:  0.004056639999930667
+Time to reduce s3 chunk locally:  0.0037390489999324927
+Time to reduce s3 chunk locally:  0.003369951999957266
+Time to reduce s3 chunk locally:  0.0037009019999914017
+Time to reduce s3 chunk locally:  0.0018902960000559688
+Time to reduce s3 chunk locally:  0.001818528000057995
+Time to reduce s3 chunk locally:  0.0014625500000420288
+Time to reduce s3 chunk locally:  0.0014252930000111519
+Time to reduce s3 chunk locally:  0.004185524000035912
+Time to reduce s3 chunk locally:  0.003818560000013349
+Time to reduce s3 chunk locally:  0.004193085999986579
+Time to reduce s3 chunk locally:  0.003948496000020896
+Time to reduce s3 chunk locally:  0.001771006000012676
+Time to reduce s3 chunk locally:  0.0018942320000405743
+Time to reduce s3 chunk locally:  0.0015076580000368267
+Time to reduce s3 chunk locally:  0.001585416000011719
+Time to reduce s3 chunk locally:  0.004148568000005071
+Time to reduce s3 chunk locally:  0.003956187000085265
+Time to reduce s3 chunk locally:  0.00423260599995956
+Time to reduce s3 chunk locally:  0.0037041260000023613
+Time to reduce s3 chunk locally:  0.0016902240000717939
+Time to reduce s3 chunk locally:  0.0017664690000174232
+Time to reduce s3 chunk locally:  0.001434196999980486
+Time to reduce s3 chunk locally:  0.0015338770000425939
+Time to reduce s3 chunk locally:  0.0040814769999997225
+Time to reduce s3 chunk locally:  0.004068787999926826
+Time to reduce s3 chunk locally:  0.0041114629999583485
+Time to reduce s3 chunk locally:  0.003724036999983582
+Time to reduce s3 chunk locally:  0.0016784859999461332
+Time to reduce s3 chunk locally:  0.001767571000073076
+Time to reduce s3 chunk locally:  56.992321323000056
+Time to reduce s3 chunk locally:  57.234536097000046
+Time to reduce s3 chunk locally:  0.00438285299992458
+Time to reduce s3 chunk locally:  54.906994966999946
+Time to reduce s3 chunk locally:  54.377733869
+Time to reduce s3 chunk locally:  66.02708975500002
+Time to reduce s3 chunk locally:  0.0015048440000100527
+Time to reduce s3 chunk locally:  0.0014837620000207608
+Time to reduce s3 chunk locally:  0.0014073759999746471
+Time to reduce s3 chunk locally:  0.0013896690001047318
+Time to reduce s3 chunk locally:  0.0043566230000351425
+Time to reduce s3 chunk locally:  0.003892761999964023
+Time to reduce s3 chunk locally:  0.003484895000042343
+Time to reduce s3 chunk locally:  0.003929788000050394
+Time to reduce s3 chunk locally:  0.0013690480000150274
+Time to reduce s3 chunk locally:  0.0014049530000193045
+Time to reduce s3 chunk locally:  0.0013483970000152112
+Time to reduce s3 chunk locally:  0.001358242000037535
+Time to reduce s3 chunk locally:  0.0035554219999767156
+Time to reduce s3 chunk locally:  0.003690116000029775
+Time to reduce s3 chunk locally:  0.004101386999991519
+Time to reduce s3 chunk locally:  0.0036379770000394274
+Time to reduce s3 chunk locally:  0.0013373809999848163
+Time to reduce s3 chunk locally:  0.0013566100000161896
+Time to reduce s3 chunk locally:  0.0013363589999926262
+Time to reduce s3 chunk locally:  0.0013560280000319835
+Time to reduce s3 chunk locally:  0.0034002780000719213
+Time to reduce s3 chunk locally:  0.003657446000033815
+Time to reduce s3 chunk locally:  0.0040552670000124635
+Time to reduce s3 chunk locally:  0.004114768000022195
+Time to reduce s3 chunk locally:  0.0015115740000055666
+Time to reduce s3 chunk locally:  0.0013744970000288959
+Time to reduce s3 chunk locally:  69.74682162800002
+Time to reduce s3 chunk locally:  74.14744393999996
+Time to reduce s3 chunk locally:  67.66382600700001
+Time to reduce s3 chunk locally:  0.0041487439999627895
+Time to reduce s3 chunk locally:  63.10698862700008
+Time to reduce s3 chunk locally:  63.04342292499996
+Time to reduce s3 chunk locally:  63.04472953700008
+Time to reduce s3 chunk locally:  49.29865809099999
+Time to reduce s3 chunk locally:  85.41545178099994
+Time to reduce s3 chunk locally:  85.42018092499995
+Time to reduce s3 chunk locally:  72.56748020599991
+Time to reduce s3 chunk locally:  0.003793848000100297
+Time to reduce s3 chunk locally:  0.004171157999962816
+Time to reduce s3 chunk locally:  78.72072404999994
+Time to reduce s3 chunk locally:  73.76821555100003
+Time to reduce s3 chunk locally:  137.25768881999994
+Time to reduce s3 chunk locally:  95.46114719799994
+Time to reduce s3 chunk locally:  85.067552471
+Time to reduce s3 chunk locally:  70.49650613100005
+Time to reduce s3 chunk locally:  0.003619604000050458
+Time to reduce s3 chunk locally:  0.004118878999975095
+Time to reduce s3 chunk locally:  84.75155007199999
+Time to reduce s3 chunk locally:  84.81010258399999
+Time to reduce s3 chunk locally:  55.61077980899995
+Time to reduce s3 chunk locally:  0.001372476000028655
+Time to reduce s3 chunk locally:  0.0013171720000855203
+Time to reduce s3 chunk locally:  0.003161400999942998
+Time to reduce s3 chunk locally:  0.0036134839999704127
+Time to reduce s3 chunk locally:  0.0033448180000732464
+Time to reduce s3 chunk locally:  0.0038801179999836677
+Time to reduce s3 chunk locally:  0.00170068199997786
+Time to reduce s3 chunk locally:  0.0016157239999756712
+Time to reduce s3 chunk locally:  0.0013909840000678741
+Time to reduce s3 chunk locally:  0.0013361509999185728
+Time to reduce s3 chunk locally:  0.004182344000014382
+Time to reduce s3 chunk locally:  0.003762369000014587
+Time to reduce s3 chunk locally:  0.003979196999921442
+Time to reduce s3 chunk locally:  0.003347762999965198
+Time to reduce s3 chunk locally:  0.0017685450000044511
+Time to reduce s3 chunk locally:  0.0017803819999926418
+Time to reduce s3 chunk locally:  0.0013698620000468509
+Time to reduce s3 chunk locally:  0.0013582739999264959
+Time to reduce s3 chunk locally:  0.0041327399999318
+Time to reduce s3 chunk locally:  0.003800296999997954
+Time to reduce s3 chunk locally:  0.004209234999962064
+Time to reduce s3 chunk locally:  0.003836282000065694
+Time to reduce s3 chunk locally:  0.0017016529999409613
+Time to reduce s3 chunk locally:  0.0018078340000329263
+Time to reduce s3 chunk locally:  0.0014287510000485781
+Time to reduce s3 chunk locally:  0.001374628999997185
+Time to reduce s3 chunk locally:  0.004135663999932149
+Time to reduce s3 chunk locally:  0.00391952699999365
+Time to reduce s3 chunk locally:  0.004196877000026689
+Time to reduce s3 chunk locally:  0.003925395999999637
+Time to reduce s3 chunk locally:  0.0016333899999381174
+Time to reduce s3 chunk locally:  0.0017632469999853129
+Time to reduce s3 chunk locally:  0.0016137409999146257
+Time to reduce s3 chunk locally:  0.001418264999983876
+Time to reduce s3 chunk locally:  0.0039027920000762606
+Time to reduce s3 chunk locally:  0.0039263879999680285
+Time to reduce s3 chunk locally:  0.004168964999962554
+Time to reduce s3 chunk locally:  0.003870373000040672
+Time to reduce s3 chunk locally:  0.0017650390000198968
+Time to reduce s3 chunk locally:  0.0017315080000344096
+Time to reduce s3 chunk locally:  0.0014196470000342742
+Time to reduce s3 chunk locally:  0.0014061260000062248
+Time to reduce s3 chunk locally:  0.003865134999955444
+Time to reduce s3 chunk locally:  0.00370632499993917
+Time to reduce s3 chunk locally:  0.004432763000068007
+Time to reduce s3 chunk locally:  0.0037234199999147677
+Time to reduce s3 chunk locally:  0.001378313999907732
+Time to reduce s3 chunk locally:  0.0014364520000071934
+Time to reduce s3 chunk locally:  0.0013778539999975692
+Time to reduce s3 chunk locally:  0.0013606180000351742
+Time to reduce s3 chunk locally:  0.0036784730000363197
+Time to reduce s3 chunk locally:  0.0036688479999611445
+Time to reduce s3 chunk locally:  0.003985467000006793
+Time to reduce s3 chunk locally:  0.0037902909999729673
+Time to reduce s3 chunk locally:  0.0013265560000945698
+Time to reduce s3 chunk locally:  0.0013380340000139768
+Time to reduce s3 chunk locally:  0.0013439730000754935
+Time to reduce s3 chunk locally:  0.001372134999996888
+Time to reduce s3 chunk locally:  0.0035128119999399132
+Time to reduce s3 chunk locally:  0.003697762000001603
+Time to reduce s3 chunk locally:  0.004075242999988404
+Time to reduce s3 chunk locally:  0.004034380999996756
+Time to reduce s3 chunk locally:  0.0013504720000128145
+Time to reduce s3 chunk locally:  0.0013367210000296836
+Time to reduce s3 chunk locally:  0.0012969910000037999
+Time to reduce s3 chunk locally:  0.0012734860000591652
+Time to reduce s3 chunk locally:  0.0036321730000281605
+Time to reduce s3 chunk locally:  0.0037501009999232338
+Time to reduce s3 chunk locally:  0.004155503999982102
+Time to reduce s3 chunk locally:  0.0038240819999373343
+Time to reduce s3 chunk locally:  0.001385065000022223
+Time to reduce s3 chunk locally:  0.0013478189999887036
+Time to reduce s3 chunk locally:  0.00163482200002818
+Time to reduce s3 chunk locally:  0.0015930389999994077
+Time to reduce s3 chunk locally:  0.0035242000000152984
+Time to reduce s3 chunk locally:  0.0036707309999428617
+Time to reduce s3 chunk locally:  0.004090606000090702
+Time to reduce s3 chunk locally:  0.004003434000082962
+Time to reduce s3 chunk locally:  0.0014075079999429363
+Time to reduce s3 chunk locally:  0.0015558430000055523
+Time to reduce s3 chunk locally:  88.01110853800003
+Time to reduce s3 chunk locally:  83.19698853700004
+Time to reduce s3 chunk locally:  83.47005749499999
+Time to reduce s3 chunk locally:  83.44531994299996
+Time to reduce s3 chunk locally:  107.93962737499999
+Time to reduce s3 chunk locally:  108.10493294700007
+Time to reduce s3 chunk locally:  162.73270104500006
+Time to reduce s3 chunk locally:  99.522817992
+Time to reduce s3 chunk locally:  92.01761216
+Time to reduce s3 chunk locally:  87.18686277999996
+Time to reduce s3 chunk locally:  0.003753914999947483
+Time to reduce s3 chunk locally:  0.0035353740000800826
+Time to reduce s3 chunk locally:  0.004186797999977898
+Time to reduce s3 chunk locally:  135.0531132619999
+Time to reduce s3 chunk locally:  97.70129584400001
+Time to reduce s3 chunk locally:  97.705254717
+Time to reduce s3 chunk locally:  145.904619691
+Time to reduce s3 chunk locally:  84.38862254500009
+Time to reduce s3 chunk locally:  62.89416180500007
+Time to reduce s3 chunk locally:  0.0036064610000039465
+Time to reduce s3 chunk locally:  0.003647473999990325
+Time to reduce s3 chunk locally:  0.003750860000081957
+Time to reduce s3 chunk locally:  0.0017109860000346089
+Time to reduce s3 chunk locally:  0.0017734609999706663
+Time to reduce s3 chunk locally:  0.001576964000037151
+Time to reduce s3 chunk locally:  0.0014320840000436874
+Time to reduce s3 chunk locally:  0.0041660470000124405
+Time to reduce s3 chunk locally:  0.0036381190000156494
+Time to reduce s3 chunk locally:  0.0035912089999783348
+Time to reduce s3 chunk locally:  0.003483125000002474
+Time to reduce s3 chunk locally:  0.0017259979999835195
+Time to reduce s3 chunk locally:  0.0018631869999126138
+Time to reduce s3 chunk locally:  0.0013812679999318789
+Time to reduce s3 chunk locally:  0.0013727150000022448
+Time to reduce s3 chunk locally:  0.004205157000001236
+Time to reduce s3 chunk locally:  0.0038667450000957615
+Time to reduce s3 chunk locally:  0.004111034000061409
+Time to reduce s3 chunk locally:  0.00346904400009862
+Time to reduce s3 chunk locally:  0.0017745319998994091
+Time to reduce s3 chunk locally:  0.0017645970000330635
+Time to reduce s3 chunk locally:  0.001437402999954429
+Time to reduce s3 chunk locally:  0.001396540999962781
+Time to reduce s3 chunk locally:  0.004193417999999838
+Time to reduce s3 chunk locally:  0.0037980810000135534
+Time to reduce s3 chunk locally:  0.004157274000021971
+Time to reduce s3 chunk locally:  0.0033351010000615133
+Time to reduce s3 chunk locally:  0.001705889000049865
+Time to reduce s3 chunk locally:  0.001772028000004866
+Time to reduce s3 chunk locally:  0.001432816000033199
+Time to reduce s3 chunk locally:  0.0013912529999515755
+Time to reduce s3 chunk locally:  0.003950592000023789
+Time to reduce s3 chunk locally:  0.004126577999954861
+Time to reduce s3 chunk locally:  0.0040145780000102604
+Time to reduce s3 chunk locally:  0.003144071999940934
+Time to reduce s3 chunk locally:  0.001638696999975764
+Time to reduce s3 chunk locally:  0.0016868000000158645
+Time to reduce s3 chunk locally:  0.001400728000021445
+Time to reduce s3 chunk locally:  0.0014270469999928537
+Time to reduce s3 chunk locally:  0.003953685999931622
+Time to reduce s3 chunk locally:  0.0038749779999989187
+Time to reduce s3 chunk locally:  0.0034723389999271603
+Time to reduce s3 chunk locally:  0.0032715250000592278
+Time to reduce s3 chunk locally:  0.0015931179999597589
+Time to reduce s3 chunk locally:  0.0016042350000589067
+Time to reduce s3 chunk locally:  0.0013765400000238515
+Time to reduce s3 chunk locally:  0.001470972999982223
+Time to reduce s3 chunk locally:  0.003859773999920435
+Time to reduce s3 chunk locally:  0.003833784999983436
+Time to reduce s3 chunk locally:  0.0037250899999889953
+Time to reduce s3 chunk locally:  0.003410696000059943
+Time to reduce s3 chunk locally:  0.0013717939999651207
+Time to reduce s3 chunk locally:  0.0013809770000534627
+Time to reduce s3 chunk locally:  0.0013549980000107098
+Time to reduce s3 chunk locally:  0.0014903829999184381
+Time to reduce s3 chunk locally:  0.004054058000065197
+Time to reduce s3 chunk locally:  0.0038027379999903133
+Time to reduce s3 chunk locally:  0.004095210000059524
+Time to reduce s3 chunk locally:  0.003745422000065446
+Time to reduce s3 chunk locally:  0.0014193259999046859
+Time to reduce s3 chunk locally:  0.0014090299999907074
+Time to reduce s3 chunk locally:  0.0017464500000414773
+Time to reduce s3 chunk locally:  0.0015376540000033856
+Time to reduce s3 chunk locally:  0.0036041570000406864
+Time to reduce s3 chunk locally:  0.003750167999896803
+Time to reduce s3 chunk locally:  0.004105576000029032
+Time to reduce s3 chunk locally:  0.004032565999978033
+Time to reduce s3 chunk locally:  0.0013990850000027422
+Time to reduce s3 chunk locally:  0.0014134969999304303
+Time to reduce s3 chunk locally:  0.0015393070000300213
+Time to reduce s3 chunk locally:  0.0013351679999686894
+Time to reduce s3 chunk locally:  0.0035860410000623233
+Time to reduce s3 chunk locally:  0.0037613450000435478
+Time to reduce s3 chunk locally:  0.004175501999952758
+Time to reduce s3 chunk locally:  0.00394185799996194
+Time to reduce s3 chunk locally:  0.0014295709999032624
+Time to reduce s3 chunk locally:  0.0014243329999317211
+Time to reduce s3 chunk locally:  0.0013598049999927753
+Time to reduce s3 chunk locally:  0.0013609979999955613
+Time to reduce s3 chunk locally:  0.003428982999935215
+Time to reduce s3 chunk locally:  0.003674453999906291
+Time to reduce s3 chunk locally:  0.0040375429999812695
+Time to reduce s3 chunk locally:  0.004104695000023639
+Time to reduce s3 chunk locally:  0.0014253539999344866
+Time to reduce s3 chunk locally:  0.0014172219999863955
+Time to reduce s3 chunk locally:  88.64187318799998
+Time to reduce s3 chunk locally:  92.37090193899996
+Time to reduce s3 chunk locally:  92.49005971099996
+Time to reduce s3 chunk locally:  147.268885986
+Time to reduce s3 chunk locally:  143.37121688599996
+Time to reduce s3 chunk locally:  70.05303661699998
+Time to reduce s3 chunk locally:  63.699548410000034
+Time to reduce s3 chunk locally:  0.0015030439999463852
+Time to reduce s3 chunk locally:  119.05470968300006
+Time to reduce s3 chunk locally:  69.12322550200008
+Time to reduce s3 chunk locally:  87.497127406
+Time to reduce s3 chunk locally:  165.55954492
+Time to reduce s3 chunk locally:  143.81929961799995
+Time to reduce s3 chunk locally:  135.13548947900006
+Time to reduce s3 chunk locally:  74.99183011399998
+Time to reduce s3 chunk locally:  0.0018289669999376201
+Time to reduce s3 chunk locally:  0.0013824110000086876
+Time to reduce s3 chunk locally:  0.0013640529999747741
+Time to reduce s3 chunk locally:  0.004085658999997577
+Time to reduce s3 chunk locally:  0.0037293299999419105
+Time to reduce s3 chunk locally:  0.00364948000003551
+Time to reduce s3 chunk locally:  0.003916944000025069
+Time to reduce s3 chunk locally:  0.0019013759999779722
+Time to reduce s3 chunk locally:  0.0018271430000140754
+Time to reduce s3 chunk locally:  0.001400227999965864
+Time to reduce s3 chunk locally:  0.00136281200002486
+Time to reduce s3 chunk locally:  0.004068293000045742
+Time to reduce s3 chunk locally:  0.0038355909999836513
+Time to reduce s3 chunk locally:  0.004032527999925151
+Time to reduce s3 chunk locally:  0.0036072760000251947
+Time to reduce s3 chunk locally:  0.001795395000044664
+Time to reduce s3 chunk locally:  0.001817207999920356
+Time to reduce s3 chunk locally:  0.0014384549999704177
+Time to reduce s3 chunk locally:  0.0014176439999573631
+Time to reduce s3 chunk locally:  0.004157888999998249
+Time to reduce s3 chunk locally:  0.004035232999967775
+Time to reduce s3 chunk locally:  0.004220082999950137
+Time to reduce s3 chunk locally:  0.003953819999992447
+Time to reduce s3 chunk locally:  0.0017205629999352823
+Time to reduce s3 chunk locally:  0.0018390220000128465
+Time to reduce s3 chunk locally:  0.0014599679999491855
+Time to reduce s3 chunk locally:  0.0014341190000095594
+Time to reduce s3 chunk locally:  0.003912907999961135
+Time to reduce s3 chunk locally:  0.003986308999969879
+Time to reduce s3 chunk locally:  0.004222335999997995
+Time to reduce s3 chunk locally:  0.0034265329999243477
+Time to reduce s3 chunk locally:  0.0016854799999919123
+Time to reduce s3 chunk locally:  0.0018689959999846906
+Time to reduce s3 chunk locally:  0.0014196869999523187
+Time to reduce s3 chunk locally:  0.0014019199999211196
+Time to reduce s3 chunk locally:  0.003902873000015461
+Time to reduce s3 chunk locally:  0.004109524999989844
+Time to reduce s3 chunk locally:  0.0038067680000040127
+Time to reduce s3 chunk locally:  0.003601688000003378
+Time to reduce s3 chunk locally:  0.001444715000047836
+Time to reduce s3 chunk locally:  0.0014463269999396289
+Time to reduce s3 chunk locally:  0.00142249099997116
+Time to reduce s3 chunk locally:  0.0014468680000163658
+Time to reduce s3 chunk locally:  0.0038906249999399733
+Time to reduce s3 chunk locally:  0.003828470000030393
+Time to reduce s3 chunk locally:  0.0036367699999573233
+Time to reduce s3 chunk locally:  0.0039043949999495453
+Time to reduce s3 chunk locally:  0.0013377129999980752
+Time to reduce s3 chunk locally:  0.001359295999918686
+Time to reduce s3 chunk locally:  0.0013550999999552005
+Time to reduce s3 chunk locally:  0.001393457000062881
+Time to reduce s3 chunk locally:  0.003796973000021353
+Time to reduce s3 chunk locally:  0.0037742279999974926
+Time to reduce s3 chunk locally:  0.004713929999979882
+Time to reduce s3 chunk locally:  0.003934439999966344
+Time to reduce s3 chunk locally:  0.0013978450000422527
+Time to reduce s3 chunk locally:  0.0013493509999307207
+Time to reduce s3 chunk locally:  0.0017482540000628433
+Time to reduce s3 chunk locally:  0.001485587000047417
+Time to reduce s3 chunk locally:  0.003441305000023931
+Time to reduce s3 chunk locally:  0.0037881089999700635
+Time to reduce s3 chunk locally:  0.004054421999967417
+Time to reduce s3 chunk locally:  0.004081802999962747
+Time to reduce s3 chunk locally:  0.00141796399998384
+Time to reduce s3 chunk locally:  0.0013736880000578822
+Time to reduce s3 chunk locally:  0.0014701329999979862
+Time to reduce s3 chunk locally:  0.0013052040000047782
+Time to reduce s3 chunk locally:  0.0037078169999631427
+Time to reduce s3 chunk locally:  0.003625432999911027
+Time to reduce s3 chunk locally:  0.004161274000011872
+Time to reduce s3 chunk locally:  0.004073850999930073
+Time to reduce s3 chunk locally:  0.0014339079999672322
+Time to reduce s3 chunk locally:  0.0014261869999927512
+Time to reduce s3 chunk locally:  0.001382571000021926
+Time to reduce s3 chunk locally:  0.0013309129999470315
+Time to reduce s3 chunk locally:  0.003311658000029638
+Time to reduce s3 chunk locally:  0.0035738750000291475
+Time to reduce s3 chunk locally:  0.004077515999938441
+Time to reduce s3 chunk locally:  0.004097287000035976
+Time to reduce s3 chunk locally:  0.0014012990000082937
+Time to reduce s3 chunk locally:  0.0014113749999751235
+Time to reduce s3 chunk locally:  0.0013257849999490645
+Time to reduce s3 chunk locally:  0.001319695999995929
+Time to reduce s3 chunk locally:  0.003073379000056775
+Time to reduce s3 chunk locally:  0.0034721920000038153
+Time to reduce s3 chunk locally:  0.00414726199994675
+Time to reduce s3 chunk locally:  0.0038782159999755095
+Time to reduce s3 chunk locally:  0.0013808789999529836
+Time to reduce s3 chunk locally:  0.00138775900006749
+Time to reduce s3 chunk locally:  0.001351543999930982
+Time to reduce s3 chunk locally:  0.0013316340000528726
+Time to reduce s3 chunk locally:  0.003174470999965706
+Time to reduce s3 chunk locally:  0.003540905000022576
+Time to reduce s3 chunk locally:  0.0035436389999858875
+Time to reduce s3 chunk locally:  0.003980490000003556
+Time to reduce s3 chunk locally:  0.0017050289999360757
+Time to reduce s3 chunk locally:  0.001707332000023598
+Time to reduce s3 chunk locally:  202.2916253379999
+Time to reduce s3 chunk locally:  156.96654578799996
+Time to reduce s3 chunk locally:  288.998151464
+Time to reduce s3 chunk locally:  85.74156595
+Time to reduce s3 chunk locally:  0.003963225000006787
+Time to reduce s3 chunk locally:  188.84408154999994
+Time to reduce s3 chunk locally:  119.30891670699998
+Time to reduce s3 chunk locally:  140.45143063699993
+Time to reduce s3 chunk locally:  126.95216595199997
+Time to reduce s3 chunk locally:  231.73939828100004
+Time to reduce s3 chunk locally:  94.60913654199999
+Time to reduce s3 chunk locally:  0.003974670999923546
+Time to reduce s3 chunk locally:  0.004427985999996054
+Time to reduce s3 chunk locally:  0.0038823309999997946
+Time to reduce s3 chunk locally:  0.0017686449999700926
+Time to reduce s3 chunk locally:  0.0018058809999956793
+Time to reduce s3 chunk locally:  0.0014728469999454319
+Time to reduce s3 chunk locally:  0.0014993070000173248
+Time to reduce s3 chunk locally:  0.004187192000017603
+Time to reduce s3 chunk locally:  0.004026178999993135
+Time to reduce s3 chunk locally:  0.004346433000023353
+Time to reduce s3 chunk locally:  0.004018836999989617
+Time to reduce s3 chunk locally:  0.0017502670000340004
+Time to reduce s3 chunk locally:  0.0019684569999753876
+Time to reduce s3 chunk locally:  0.0014591770000151882
+Time to reduce s3 chunk locally:  0.0014395370000102048
+Time to reduce s3 chunk locally:  263.189855715
+Time to reduce s3 chunk locally:  322.900281383
+Time to reduce s3 chunk locally:  264.711629431
+Time to reduce s3 chunk locally:  405.99098186599997
+Time to reduce s3 chunk locally:  150.34123160899992
+Time to reduce s3 chunk locally:  192.9842540840001
+Time to reduce s3 chunk locally:  407.273343845
+Time to reduce s3 chunk locally:  185.04975142
+Time to reduce s3 chunk locally:  518.576821503
+Time to reduce s3 chunk locally:  676.1797307700001
+Time to reduce s3 chunk locally:  493.0985896970001
+Time to reduce s3 chunk locally:  495.200741709
+Time to reduce s3 chunk locally:  416.84625025399987
+Time to reduce s3 chunk locally:  675.1619617529999
+Time to reduce s3 chunk locally:  544.4125813269999
+Time to reduce s3 chunk locally:  490.052738169
+Time to reduce s3 chunk locally:  643.3748842370001
+Time to reduce s3 chunk locally:  666.1735341870001
+Time to reduce s3 chunk locally:  671.210622731
+Time to reduce s3 chunk locally:  926.010764781
+Connect timeout on endpoint URL: "https://uor-aces-o.s3-ext.jc.rl.ac.uk/bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc"
+Traceback (most recent call last):
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 1325, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/asyncio/base_events.py", line 1201, in create_connection
+    transport, protocol = await self._create_connection_transport(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        ssl_shutdown_timeout=ssl_shutdown_timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/asyncio/base_events.py", line 1234, in _create_connection_transport
+    await waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/connector.py", line 1307, in _wrap_create_connection
+    async with ceil_timeout(
+               ~~~~~~~~~~~~^
+        timeout.sock_connect, ceil_threshold=timeout.ceil_threshold
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/asyncio/timeouts.py", line 116, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/httpsession.py", line 227, in send
+    response = await session.request(
+               ^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client.py", line 746, in _connect_and_send_request
+    raise ConnectionTimeoutError(
+        f"Connection timeout to host {req.url}"
+    ) from exc
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://uor-aces-o.s3-ext.jc.rl.ac.uk/bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 129, in <module>
+    test_s3_file("cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc", "cl", args.slice[0], args.maxThreads[0])
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 43, in test_s3_file
+    result = active[slice:slice+100,0:85,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 338, in __getitem__
+    return self._get_selection(index)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 473, in _get_selection
+    return self._from_storage(ds, indexer, array._chunks, out_shape, dtype,
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              compressor, filters, drop_axes, self._axis)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 577, in _from_storage
+    result, count, out_selection = future.result()
+                                   ~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 675, in _process_chunk
+    tmp, count = reduce_opens3_chunk(ds._fh,
+                 ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+    
+    
+    ...<9 lines>...
+                                     axis=axis,
+                                     ^^^^^^^^^^
+                                     method=self.method)
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 183, in reduce_opens3_chunk
+    chunk_buffer = fh.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/utilities.py", line 157, in read
+    data = self.fh.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/spec.py", line 2125, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/caching.py", line 279, in _fetch
+    self.cache = self.fetcher(start, end)  # new block replaces old
+                 ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 2682, in _fetch_range
+    return _fetch_range(
+        self.fs,
+    ...<6 lines>...
+        details=self.details,
+    )
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 2854, in _fetch_range
+    return sync(
+        fs.loop, _inner_fetch, fs, bucket, key, version_id, start, end, req_kw, details
+    )
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 103, in sync
+    raise return_result
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 2885, in _inner_fetch
+    return await _error_wrapper(_call_and_read, retries=fs.retries)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 215, in _error_wrapper
+    raise err
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 169, in _error_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 2866, in _call_and_read
+    resp = await fs._call_s3(
+           ^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 460, in _call_s3
+    return await _error_wrapper(
+           ^^^^^^^^^^^^^^^^^^^^^
+        method, kwargs=additional_kwargs, retries=self.retries
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 215, in _error_wrapper
+    raise err
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/s3fs/core.py", line 169, in _error_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/context.py", line 36, in wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/client.py", line 418, in _make_api_call
+    http, parsed_response = await self._make_request(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+        operation_model, request_dict, request_context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/client.py", line 444, in _make_request
+    return await self._endpoint.make_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        operation_model, request_dict
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/endpoint.py", line 120, in _send_request
+    while await self._needs_retry(
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    ):
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/endpoint.py", line 280, in _needs_retry
+    responses = await self._event_emitter.emit(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/hooks.py", line 68, in _emit
+    response = await resolve_awaitable(handler(**kwargs))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/_helpers.py", line 6, in resolve_awaitable
+    return await obj
+           ^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/retryhandler.py", line 107, in _call
+    if await resolve_awaitable(self._checker(**checker_kwargs)):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/_helpers.py", line 6, in resolve_awaitable
+    return await obj
+           ^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/retryhandler.py", line 126, in _call
+    should_retry = await self._should_retry(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+        attempt_number, response, caught_exception
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/retryhandler.py", line 165, in _should_retry
+    return await resolve_awaitable(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        self._checker(attempt_number, response, caught_exception)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/_helpers.py", line 6, in resolve_awaitable
+    return await obj
+           ^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/retryhandler.py", line 174, in _call
+    checker(attempt_number, response, caught_exception)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/botocore/retryhandler.py", line 247, in __call__
+    return self._check_caught_exception(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        attempt_number, caught_exception
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/botocore/retryhandler.py", line 416, in _check_caught_exception
+    raise caught_exception
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/endpoint.py", line 201, in _do_get_response
+    http_response = await self._send(request)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/endpoint.py", line 303, in _send
+    return await self.http_session.send(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiobotocore/httpsession.py", line 273, in send
+    raise ConnectTimeoutError(endpoint_url=request.url, error=e)
+botocore.exceptions.ConnectTimeoutError: Connect timeout on endpoint URL: "https://uor-aces-o.s3-ext.jc.rl.ac.uk/bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc"
+[User 12] Finished at 1792664996.181420868
+[User 12] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_s3_storage_chunk/job_61483105_users_96/user_12.csv

@@ -1,0 +1,76 @@
+[User 65] Ready at 1792493365.552078574
+[User 65] RELEASED at 1792493365.832937229
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 127, in <module>
+    test_https_file(args.maxThreads[0], args.slice[0])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 70, in test_https_file
+    result = active[slice:slice+100,0:85,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 324, in __getitem__
+    self.__load_nc_file()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 310, in __load_nc_file
+    self.ds = nc[ncvar]
+              ~~^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/high_level.py", line 71, in __getitem__
+    return self.__getitem_lazy_control(y, noindex=False)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/high_level.py", line 139, in __getitem_lazy_control
+    return Dataset(obj_name, DatasetID(dataobjs, noindex=noindex), self)
+                             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/h5d.py", line 333, in __init__
+    self._build_index()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/h5d.py", line 591, in _build_index
+    chunk_btree = BTreeV1RawDataChunks(
+        fh,
+    ...<2 lines>...
+        fetch_fn=self._make_btree_fetch_fn(),
+    )
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 132, in __init__
+    super().__init__(fh, offset)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 25, in __init__
+    self._read_children()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 137, in _read_children
+    super()._read_children()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 34, in _read_children
+    child_node = self._read_node(child_addr, node_level - 1)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 180, in _read_node
+    node = self._read_node_header(offset, node_level)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/btree.py", line 82, in _read_node_header
+    node = _unpack_struct_from_file(self.B_LINK_NODE, self.fh)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/core.py", line 48, in _unpack_struct_from_file
+    buf = fh.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/utilities.py", line 157, in read
+    data = self.fh.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/spec.py", line 2125, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/caching.py", line 539, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 118, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 103, in sync
+    raise return_result
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 704, in async_fetch_range
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 636, in raise_for_status
+    raise ClientResponseError(
+    ...<5 lines>...
+    )
+aiohttp.client_exceptions.ClientResponseError: 429, message='Too Many Requests', url='https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc'
+[User 65] Finished at 1792493394.650800037
+[User 65] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_https_storage_total/job_60886687_users_96/user_65.csv

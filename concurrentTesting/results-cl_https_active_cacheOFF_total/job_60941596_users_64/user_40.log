@@ -1,0 +1,9 @@
+[User 40] Ready at 1792502186.760981685
+[User 40] RELEASED at 1792502187.083083376
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Loaded dataset <HDF5 dataset "cl": shape (600, 85, 144, 192), type "float32">
+Time elapsed:  84.68993040500027
+[[[[99.99767303466797]]]]
+[User 40] Finished at 1792502272.984563032
+[User 40] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_https_active_cacheOFF_total/job_60941596_users_64/user_40.csv

@@ -1,0 +1,12 @@
+[User 19] Ready at 1792490184.807893162
+[User 19] RELEASED at 1792490184.922221077
+30 100
+S3 Test file path: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Target Variable: ta
+Dataset loaded from S3 with s3fs and Pyfive: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc (1.1,6.7)
+Loaded dataset <HDF5 dataset "ta": shape (1200, 19, 144, 192), type "float32">
+Time elapsed:  193.0297709450001
+Confirm slice is 100
+Result is [[[[314.5147705078125]]]]
+[User 19] Finished at 1792490378.979028984
+[User 19] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-ta_s3_storage_total/job_60868936_users_48/user_19.csv

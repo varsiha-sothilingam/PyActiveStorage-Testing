@@ -1,0 +1,49 @@
+[User 12] Ready at 1792501987.183513557
+[User 12] RELEASED at 1792501988.068080626
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Loaded dataset <HDF5 dataset "cl": shape (600, 85, 144, 192), type "float32">
+Reductionist error: HTTP 400: Bad Request
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 127, in <module>
+    test_https_file(args.maxThreads[0], args.slice[0])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 70, in test_https_file
+    result = active[slice:slice+100,0:85,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 342, in __getitem__
+    return self._get_selection(index)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 473, in _get_selection
+    return self._from_storage(ds, indexer, array._chunks, out_shape, dtype,
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              compressor, filters, drop_axes, self._axis)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 577, in _from_storage
+    result, count, out_selection = future.result()
+                                   ~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 752, in _process_chunk
+    tmp, count = reductionist.reduce_chunk(session,
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+                                           self.active_storage_url,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+                                           interface_type="https",
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+                                           option_disable_chunk_cache=chunk_caching,)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/reductionist.py", line 99, in reduce_chunk
+    decode_and_raise_error(response)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/reductionist.py", line 270, in decode_and_raise_error
+    raise ReductionistError(response.status_code, error)
+activestorage.reductionist.ReductionistError: Reductionist error: HTTP 400: Bad Request
+[User 12] Finished at 1792502138.830994881
+[User 12] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_https_active_cacheOFF_total/job_60939862_users_96/user_12.csv

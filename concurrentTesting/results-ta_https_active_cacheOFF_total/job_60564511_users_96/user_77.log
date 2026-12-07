@@ -1,0 +1,9 @@
+[User 77] Ready at 1792417435.033225128
+[User 77] RELEASED at 1792417435.150348833
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/CMIP/MOHC/HadGEM3-GC31-LL/piControl/r1i1p1f1/Amon/ta/gn/v20190628/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Loaded dataset <HDF5 dataset "ta": shape (1200, 19, 144, 192), type "float32">
+Time elapsed:  28.381401382999684
+[[[[314.5147705078125]]]]
+[User 77] Finished at 1792417464.692311779
+[User 77] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-ta_https_active_cacheOFF_total/job_60564511_users_96/user_77.csv

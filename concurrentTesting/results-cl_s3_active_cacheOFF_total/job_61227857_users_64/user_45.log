@@ -1,0 +1,12 @@
+[User 45] Ready at 1792575463.151302805
+[User 45] RELEASED at 1792575463.818351750
+30 100
+S3 Test file path: bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Target Variable: cl
+Dataset loaded from S3 with s3fs and Pyfive: bnl/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc (2.5,3.7)
+Loaded dataset <HDF5 dataset "cl": shape (600, 85, 144, 192), type "float32">
+Time elapsed:  414.3873132210001
+Confirm slice is 100
+Result is [[[[99.99767303466797]]]]
+[User 45] Finished at 1792575880.725864297
+[User 45] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_s3_active_cacheOFF_total/job_61227857_users_64/user_45.csv

@@ -1,0 +1,1675 @@
+[User 82] Ready at 1792494526.827620399
+[User 82] RELEASED at 1792494527.259760287
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc
+Loaded dataset <HDF5 dataset "cl": shape (600, 85, 144, 192), type "float32">
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3634244719996786
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.628888518000167
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6466556689993013
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.661798883999836
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6890222960000756
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.738470705000509
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7497640520005007
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7384102040005018
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7453819199999998
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.842621484999654
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8510829719998583
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8705405880000399
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8724846449995312
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8860657499999434
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9045521179996285
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9145307789995059
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8926071859996227
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9029499859998396
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9401125590002266
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.965178159000061
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0055805689999033
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.015198013000372
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.036224960000254
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0302631899994594
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.043700037000235
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0723752720004995
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.28708555600042
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.309745140999439
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.465264321000177
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.183557956000186
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7362020789996677
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3743589969999448
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3951240290007263
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4880610199998046
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.016757921000135
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.961781996999889
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8539336100002402
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.243655671999477
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.267241737000404
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.16032782900038
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+429, message='Too Many Requests', url='https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc'
+Reducing chunk of object <class 'str'>
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.453078896000079
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.523584237999785
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5087893590007297
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4151563229997919
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7011314080000375
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8003197779999027
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.771072446999824
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8661611110001104
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0760504999998375
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.137905538999803
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.322162419000051
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.101340469000206
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2040445620004903
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.1175669919994107
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.317966157000228
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.447497703999943
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.3141065939998953
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.411246057000426
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.555730639999638
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  4.094524309999542
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.141345975999684
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5815078260002338
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9228528350004126
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.949075128000004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.9532824669995534
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.393127823999748
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2757286030000614
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.938699073000862
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6541556749998563
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.372373208000681
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.326042980999773
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4851364630003445
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.241170807000344
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2448513190001904
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5282432389994938
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4895942100001776
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.999581587000648
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6061571270001878
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9114600970005995
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6428123929999856
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.947074392999639
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.139652916999694
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.268160825999985
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  6.135492528999748
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  5.314770752999721
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.470392590999836
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.980174584999986
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8838695009999356
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.622884425999473
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2481724709996342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.093836174999524
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.3283450429998993
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9015715639998234
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1844442679994245
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.179664788000082
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0379300370004785
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.112919284999407
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.212282808999589
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0139222750003682
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2791473689994746
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7104015969998727
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9896935110000413
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6765001140001914
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2337271070000497
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1522493430002214
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8889961779996156
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8277773429999797
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2448629259997688
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.910510142000021
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.392749010999978
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.122139008000886
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.94912561000001
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.155394677000004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.258342356999492
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.37898175600003
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.99768154100002
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8840349510001033
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.654669862999981
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2106450850005785
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3603360670003894
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7989939640001467
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.423160079999434
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4539776640003765
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1363946120000037
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3639617260005252
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.273192370000288
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.264520824999636
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.348837079000077
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.274521798999558
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.952132404000622
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1173799070002133
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0986011169998164
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1758370500001547
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.275256609999815
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0209198900001866
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4752930979993835
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2290927739995823
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4789534289993753
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.334742238000217
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.152810771000077
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.25603650299945
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9740060109998012
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.091907801999696
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4169131300004665
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.384183265999127
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0696813120002844
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1438724139998158
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3318953960006183
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.590544181000041
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9971152549996987
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0128321669999423
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0240611680001166
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4464859019999494
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1224430490001396
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5411872209997455
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.446294642999419
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5764086190001763
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.409645836999516
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4823752699994657
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0880559500001254
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4076403660001233
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2403794310002922
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.145975021000595
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.131426164000004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.076185171999896
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1058190849998937
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2074021930002345
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4373053979998076
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.322563041999274
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2266665080005623
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6275389009997525
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.67249960800018
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.735039121999762
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1914109570006985
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.104037633000189
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9865126019994932
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.436097181999685
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5195512119998966
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4481436269998085
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4230505349996747
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.365391336999892
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.322675612000239
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2347689019998143
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4511305910000374
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.506343562999973
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1837327929997628
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5039726589993734
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2015710010000475
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.422140699999545
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5965958169999794
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.241039518999969
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5799808279998615
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2413276440001937
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.530630907000159
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2526781269998537
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.062442510999972
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7045868100003645
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2293494019995705
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1967439970003397
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.534915713000373
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.430410717999621
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4752675689996977
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.601318724999146
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5501958750000995
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2997810619999655
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.486986438999338
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.173166023999329
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8051768380000794
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5487976120002713
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.490772341000593
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5654242789996715
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.628081720999944
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3980966730005093
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3820919259997027
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5770003130000987
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.573148673000105
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6005290910006806
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.591124198000216
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.525565031000042
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1831602479996945
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2840771199998926
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1771864399997867
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5073030719995586
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5267165909999676
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4761903230000826
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.265311408999878
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3063383019998582
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.907529849999264
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.908641330000137
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2438726099999258
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1856311629999254
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1771447769997394
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.186052969999764
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7209219870001107
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7266818110001623
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7718089109994253
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2396728640005676
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3861968390001493
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8261723780005923
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.16957210199962
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.821259803999965
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.724823743000343
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7333082660006767
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3488654620005036
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8719204950002677
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1695299089997206
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.55304884600082
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7779427710001983
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.767864379000457
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1958410820006975
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4375564869997106
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8014897160001055
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.215289163000307
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5509003289998873
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6774932450007327
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2649205799998526
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.42756926400034
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4307283480002297
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3725639969998156
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.644020738999643
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6346704180004963
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4936042099998303
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.478057625000474
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3620866130004288
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4051567030001024
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4803597140007696
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.650412379000045
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8120497749996503
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7111377399996854
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3764413760000025
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5910684939999555
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2547076639993975
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.454799787000411
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.827253371000552
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8337030390002838
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8082664670000668
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2328802880001604
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.429922128999351
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5630161999997654
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8955986490000214
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.823333007000656
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.818296194999675
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2059637390002536
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8152156289997947
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.519172291000359
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.317348540999774
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5403165050001917
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.420701525000368
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5571562739996807
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.426052711999546
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.818726604999938
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.841210845000205
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2206379360004576
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6606853430002957
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.347354538000218
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.397750410000299
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7066292270001213
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.518722840999544
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7692886519998865
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.543920992000494
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.580000480000308
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.926175519000026
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4946516030004204
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.752170501999899
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.335379371000272
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.259305974000199
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7844868100000895
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8132186419998106
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4183983749999243
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4749804350003615
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.697026734999781
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7090837369996734
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.642253568000342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2960097929999392
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3033669320002446
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0368229460000293
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.439916063000055
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4737191580006765
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4800425849998646
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5958803159992385
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.435470145000181
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.339622884000164
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.757083627000611
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.38986833799936
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4682252860002336
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3041517579995343
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.263957453999865
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7379383830002553
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.727089316999809
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.724808008999389
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3589910339997004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.496888022999883
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7955789430006917
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4354201390005983
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3494133300000613
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5933622310003557
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.811435997999979
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3304864669999006
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.80427723899993
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.609178021999469
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.34985573799986
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.57469143399976
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.379988186999981
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2518066209995595
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.572719743999187
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.244900002999202
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6494381459997385
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.987361487000271
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.61612019399945
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.8351487159998214
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.693288575999759
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.323907212999984
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.455801320000319
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3893677920004848
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.804545183999835
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.501994229999582
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0277079010002126
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2085505390004982
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.581114321000314
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5277835540000524
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8252814520001266
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.386252262999733
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8338973429999896
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7417951710003763
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.739141471000039
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9458831029996873
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3138942109999334
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3661759730002814
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.903443014000004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7625038579999455
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4020470329996897
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.90220604499973
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2947142249995522
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5838414919999195
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7408582959997148
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.590693478000503
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.668482377000146
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.278323184000328
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3392987139995967
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.503742121000869
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2044919780000782
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.033331757000269
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6537496709997868
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.768687843999942
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3345040379999773
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.637848641999881
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6327887739998914
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.291510983999615
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4025429020002775
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.305618764999963
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9090861929998937
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.574397059000148
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6699803810006415
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6710339629999
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6992022730000826
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.919463232000453
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4491942049999125
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.302610769000239
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.583591665000313
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1904778660000375
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6198315829997227
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2581149140005436
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.55366739100009
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.243867302000581
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5289094850004403
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.490248278000763
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  0.2002655140004208
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.544579268999769
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.49213276699993
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4510288370001945
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3753058000002056
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  0.7168400930004282
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.928548795000097
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.807926122999561
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2592428910002127
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.130893360999835
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0583426079992933
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0244116300000314
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0906133769994995
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.4051967049999803
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3158948450000025
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.593855536000774
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9992283999999927
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.9612013639998622
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3805244870000024
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.627338958999644
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7171878429999197
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0807083859999693
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6584861800001818
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.730054929000289
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  4.500443199999609
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.3567750869997326
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.5480266289996507
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.777668435999658
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0461314409994884
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8821418120005546
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.633650669000417
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.232099357000152
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  5.6690999779993945
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5180473899999924
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  0.712431961999755
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4274270989999422
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.063860573999591
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.695294697999998
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5986156480003046
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.330177791999631
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9413134159995025
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6906171579994407
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2469136690006053
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.517633243999626
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.272513416000038
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.5784759859998303
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8965366770007677
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.127385269000115
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.177030396000191
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.995529030000398
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.167966508000063
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.3783526469997014
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7749564069999906
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.5588856790000136
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4187763849995463
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.740713600000163
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.893217249999907
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.511765526999625
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.870687394000015
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4504080699998667
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.2561396020000757
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.9278936779992364
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7999107289997482
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.4498325519998616
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.5327575830006026
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  4.014243464000174
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.446843935999823
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.030597074999605
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3753610339999796
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0647682759999952
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2817988260003403
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.213230692000252
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.354436471000554
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4402602330001173
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.307937229000345
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6961286879995896
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3764850929992463
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7037254589995428
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.547492259000137
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.626017411000248
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.239486071000101
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5442916729998615
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.1163780450006016
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8182714380000107
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.775093014000049
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.284211082999718
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8026215360005153
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.706264985999951
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.1923189720000664
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7776164769993557
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.143930093000563
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.046517116999894
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0735695700004726
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3442864620001274
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7437834370002747
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.3651121879993298
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9240122299997893
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0553657669997847
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6541792709995207
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.997120134999932
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.331017129000429
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.258328075999998
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1329868929997247
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1927251229999456
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8234501039996758
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5477880759999607
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.370475209999313
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5179320959996403
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.562002618000406
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.221569835000082
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2127669809997315
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8705840129996432
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3531140529994445
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3761786900004154
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6498918920005963
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.7534676120003496
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.749531073000071
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.9032177640001464
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.082292760999735
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.5020193500004098
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.148494858999584
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.798866301000089
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.84350142600033
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8851588319994335
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.464472573999956
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8341162130000157
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.46432915800051
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5079368100005013
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.615127275999839
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.686126872999921
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4616014559996984
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1326804989994343
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0623979550000513
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8847081289995913
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.230300258999705
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.076028753999708
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1228811299997687
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3369467789998453
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.4450451639995663
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.426008455000556
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5606466990002446
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9955003139994005
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.779058927000733
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9253588120000131
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2278311870004472
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.585903749000863
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.651824893000594
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6912380260000646
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.330396381000355
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0606768729994656
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2512005649996354
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3081259439995847
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.0633297750000565
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6290583370000604
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1085826720000114
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.004927143000714
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5830692449999333
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.633459308000056
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1956916859999183
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2133602479998444
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8171129060001476
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.227445354000338
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3642868179995276
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9224838669997553
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1874096000001373
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.998861523999949
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.109674231000099
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.81535417699979
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5782927560003372
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.945014386999901
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2840053709996937
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.388106415999573
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.101206293999894
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.02491160199952
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.16672459900019
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6918923329994868
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9465698980002344
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1894375940000828
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8567387289995168
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.8179514040002687
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3110618909995537
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.953609766000227
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.195278762000271
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8418339340005332
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8810343459999785
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8629934919999869
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6496583489997647
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.161373060999722
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.3608694129998185
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.465151620999677
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1863153149997743
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2027078300006906
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1534312390003834
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9489270800004306
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0837429720004366
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7226666810001916
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0112309879996246
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8262235130005138
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2149545470001613
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2631399479996617
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.78343131299971
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.204565576999812
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.203172341000027
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2276656470003218
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.4269942669998272
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.938295552999989
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8118990650000342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7373634120003771
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.1266617739993308
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.175609206000445
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.712074426000072
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7990352839997286
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2878657659994133
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.152846975999637
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.083638594000149
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.737838730000476
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.2336076270003105
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8968632280002566
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7787635879994923
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0999644769999577
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.394197790999897
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6282543799998166
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.094492696999623
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.751368526999613
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.20610695600044
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.600722921999477
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0738384340002085
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8921500149999702
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8265241669996612
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5270623819997127
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9748314979997303
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.032019374999436
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5197149179994085
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.4920374450002782
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7748079699995287
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7572817139998733
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6211863470007302
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.6126731350004775
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4760068330006106
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  3.46109850799985
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9069731170002342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.5483352130004278
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.79662954899959
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.953007045999584
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0841039280003315
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6446377390002453
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.663084496999545
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4363237719999233
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6430962399999771
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4201971510001385
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6193455459997494
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.934656764000465
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6131048449997252
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6205110669998248
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.0004336399997555
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.393978626999342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9864557760001844
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4969785970006342
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6381035240001438
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6263889399997424
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7123364489998494
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.8191915349998453
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.700550877999376
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5826655030004986
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.773569488999783
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5309584099995845
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5223321330004183
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7554340209999282
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5461936539995804
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.067867851000301
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3595228449994465
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.707426549000047
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7128127289997792
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4036773650004761
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5630997739999657
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5624848449997444
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7612855749994196
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7564079230005518
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6207683359998555
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.954801998000221
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3670549290000054
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.340502891000142
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7863299029995687
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.783617143999436
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.674302481000268
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.9144343719999597
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6365227149999555
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2255023749994507
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5571949100003621
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4720510259994626
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.66159361300015
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4857458520000364
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.664078158999473
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4411441069996727
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.706217531999755
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3047762790001798
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.581013475999498
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6431272559993886
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6386443609999333
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4123155790002784
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.605511719999413
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5700872629995501
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7204802169999311
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.542644189999919
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4198311270001795
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2753611450007156
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.32949138999993
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.552254484000514
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5372008439999263
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.6990920130001541
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5311933449993376
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4515000770006736
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1755656780005665
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2584823769993818
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4063658280001619
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5731842340001094
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5683790920002139
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.511309094000353
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4050889780000944
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2723867799995787
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4256482689997938
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3258040479995543
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4715546650004399
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2081653740006004
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.182280386000457
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4101419549997445
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.739595826000368
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4078480680000212
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1811634480000066
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2583177180003986
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.2218017430004693
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4042085270002644
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.449238279000383
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3364061000002039
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3295184910002718
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  0.99292723400049
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3103899930001717
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4352439899994351
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.298105888000464
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1508452389998638
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4388208959999247
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.4665212789996076
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.179476367999996
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3606039299993427
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.176154607999706
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.223857138999847
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1912668969998776
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5067168549994676
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5311746560000756
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5212634979998256
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.360656279000068
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.3677542149998771
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  2.583671936000428
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1872569970000768
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1812512810001863
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.457784695000555
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5329082059997745
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.5287701830002334
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.046773368999311
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.7581186990000788
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.152176872000382
+Reducing chunk of object <class 'str'>
+Time to reduce chunk-noReductionist:  1.1497573449996707
+Time to reduce chunk-noReductionist:  1.1647491319999972
+Time to reduce chunk-noReductionist:  1.3494859169995834
+Time to reduce chunk-noReductionist:  1.4555896580004628
+Time to reduce chunk-noReductionist:  1.2469636890000402
+Time to reduce chunk-noReductionist:  1.4791314550002426
+Time to reduce chunk-noReductionist:  1.2913327529995513
+Time to reduce chunk-noReductionist:  1.4292640829999073
+Time to reduce chunk-noReductionist:  0.9326615199997832
+Time to reduce chunk-noReductionist:  1.0428658589999031
+Time to reduce chunk-noReductionist:  1.593902490999426
+Time to reduce chunk-noReductionist:  1.103979341000013
+Time to reduce chunk-noReductionist:  1.3119340550001652
+Time to reduce chunk-noReductionist:  0.8756408290000763
+Time to reduce chunk-noReductionist:  1.0528153889999885
+Time to reduce chunk-noReductionist:  1.5761994650001725
+Time to reduce chunk-noReductionist:  0.8753222440000172
+Time to reduce chunk-noReductionist:  1.0741551010005423
+Time to reduce chunk-noReductionist:  1.1726410249993933
+Time to reduce chunk-noReductionist:  0.8700409130005937
+Time to reduce chunk-noReductionist:  1.4191707350000797
+Time to reduce chunk-noReductionist:  1.3572710140006166
+Time to reduce chunk-noReductionist:  1.1854244410005776
+Time to reduce chunk-noReductionist:  1.4150589399996534
+Time to reduce chunk-noReductionist:  1.1318440289996943
+Time to reduce chunk-noReductionist:  1.333285978999811
+Time to reduce chunk-noReductionist:  1.4746748899997328
+Time to reduce chunk-noReductionist:  1.7743734460000269
+Time to reduce chunk-noReductionist:  2.1543561749995206
+Time to reduce chunk-noReductionist:  2.826307862000249
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 51, in reduce_chunk
+    with open(rfile, 'rb') as open_file:
+         ~~~~^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 127, in <module>
+    test_https_file(args.maxThreads[0], args.slice[0])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 70, in test_https_file
+    result = active[slice:slice+100,0:85,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 338, in __getitem__
+    return self._get_selection(index)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 473, in _get_selection
+    return self._from_storage(ds, indexer, array._chunks, out_shape, dtype,
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              compressor, filters, drop_axes, self._axis)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 577, in _from_storage
+    result, count, out_selection = future.result()
+                                   ~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/users/varsiha/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 780, in _process_chunk
+    tmp, count = reduce_chunk(self.filename,
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+                              offset,
+                              ^^^^^^^
+    ...<8 lines>...
+                              axis,
+                              ^^^^^
+                              method=self.method)
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 67, in reduce_chunk
+    chunk = read_block(open_file, offset, size)
+  File "/home/users/varsiha/PyActiveStorage/activestorage/storage.py", line 160, in read_block
+    data = open_file.read(size)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 649, in read
+    return super().read(length)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/spec.py", line 2125, in read
+    out = self.cache._fetch(self.loc, self.loc + length)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/caching.py", line 517, in _fetch
+    self.cache = self.fetcher(start, bend)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 118, in wrapper
+    return sync(self.loop, func, *args, **kwargs)
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 103, in sync
+    raise return_result
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/asyn.py", line 56, in _runner
+    result[0] = await coro
+                ^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/fsspec/implementations/http.py", line 704, in async_fetch_range
+    r.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/aiohttp/client_reqrep.py", line 636, in raise_for_status
+    raise ClientResponseError(
+    ...<5 lines>...
+    )
+aiohttp.client_exceptions.ClientResponseError: 429, message='Too Many Requests', url='https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/AerChemMIP/MOHC/UKESM1-0-LL/ssp370SST-lowNTCF/r1i1p1f2/Amon/cl/gn/v20200420/cl_Amon_UKESM1-0-LL_ssp370SST-lowNTCF_r1i1p1f2_gn_205001-209912.nc'
+[User 82] Finished at 1792494623.807224709
+[User 82] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_https_storage_chunk/job_60892854_users_96/user_82.csv

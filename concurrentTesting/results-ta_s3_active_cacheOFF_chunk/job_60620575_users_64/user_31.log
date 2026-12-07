@@ -1,0 +1,112 @@
+[User 31] Ready at 1792425374.171758384
+[User 31] RELEASED at 1792425374.369469370
+30 100
+S3 Test file path: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Target Variable: ta
+Dataset loaded from S3 with s3fs and Pyfive: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc (1.0,2.4)
+Loaded dataset <HDF5 dataset "ta": shape (1200, 19, 144, 192), type "float32">
+Time to reduce s3 chunk (via reductionist):  0.5307680459991388
+Time to reduce s3 chunk (via reductionist):  0.5641506179999851
+Time to reduce s3 chunk (via reductionist):  0.5685787180009356
+Time to reduce s3 chunk (via reductionist):  0.6035156979996827
+Time to reduce s3 chunk (via reductionist):  0.6152745539984608
+Time to reduce s3 chunk (via reductionist):  0.7284380940000119
+Time to reduce s3 chunk (via reductionist):  0.7548369360010838
+Time to reduce s3 chunk (via reductionist):  0.7572319140017498
+Time to reduce s3 chunk (via reductionist):  0.7457384910012479
+Time to reduce s3 chunk (via reductionist):  0.7667594989979989
+Time to reduce s3 chunk (via reductionist):  0.7718991529982304
+Time to reduce s3 chunk (via reductionist):  0.7831954089997453
+Time to reduce s3 chunk (via reductionist):  0.7918678799978807
+Time to reduce s3 chunk (via reductionist):  0.7770687230004114
+Time to reduce s3 chunk (via reductionist):  0.7913573500009079
+Time to reduce s3 chunk (via reductionist):  0.8364264179981546
+Time to reduce s3 chunk (via reductionist):  0.8563236269983463
+Time to reduce s3 chunk (via reductionist):  0.8679929159989115
+Time to reduce s3 chunk (via reductionist):  0.8745937479980057
+Time to reduce s3 chunk (via reductionist):  0.8808735659986269
+Time to reduce s3 chunk (via reductionist):  0.9347870650017285
+Time to reduce s3 chunk (via reductionist):  0.945218313998339
+Time to reduce s3 chunk (via reductionist):  0.9842396659987571
+Time to reduce s3 chunk (via reductionist):  0.9754749040002935
+Time to reduce s3 chunk (via reductionist):  0.98140704600155
+Time to reduce s3 chunk (via reductionist):  0.9963437620026525
+Time to reduce s3 chunk (via reductionist):  1.0016133829994942
+Time to reduce s3 chunk (via reductionist):  1.013654504000442
+Time to reduce s3 chunk (via reductionist):  1.0324354270014737
+Time to reduce s3 chunk (via reductionist):  0.5581911650006077
+Time to reduce s3 chunk (via reductionist):  0.5622587899997598
+Time to reduce s3 chunk (via reductionist):  0.6122443759995804
+Time to reduce s3 chunk (via reductionist):  0.1791710219986271
+Time to reduce s3 chunk (via reductionist):  0.21000317099969834
+Time to reduce s3 chunk (via reductionist):  0.25830925999980536
+Time to reduce s3 chunk (via reductionist):  0.15756164599952172
+Time to reduce s3 chunk (via reductionist):  0.14366747500025667
+Time to reduce s3 chunk (via reductionist):  0.11215761100174859
+Time to reduce s3 chunk (via reductionist):  0.40941358900090563
+Time to reduce s3 chunk (via reductionist):  0.47200037199945655
+Time to reduce s3 chunk (via reductionist):  1.2236589079984697
+Time to reduce s3 chunk (via reductionist):  0.09010971300085657
+Time to reduce s3 chunk (via reductionist):  0.10427439199702349
+Time to reduce s3 chunk (via reductionist):  0.10773885599701316
+Time to reduce s3 chunk (via reductionist):  2.090882350999891
+Time to reduce s3 chunk (via reductionist):  0.1175137630016252
+Time to reduce s3 chunk (via reductionist):  1.5012667709997913
+Time to reduce s3 chunk (via reductionist):  1.5202035200018145
+Time to reduce s3 chunk (via reductionist):  1.5599825760000385
+Time to reduce s3 chunk (via reductionist):  1.527673454998876
+Time to reduce s3 chunk (via reductionist):  0.8146669649977412
+Time to reduce s3 chunk (via reductionist):  0.3515308030000597
+Time to reduce s3 chunk (via reductionist):  0.2449012329998368
+Time to reduce s3 chunk (via reductionist):  0.24830625699905795
+Time to reduce s3 chunk (via reductionist):  0.24252352100302232
+Time to reduce s3 chunk (via reductionist):  0.25212097999974503
+Time to reduce s3 chunk (via reductionist):  0.5876225779975357
+Time to reduce s3 chunk (via reductionist):  0.7124193849995208
+Time to reduce s3 chunk (via reductionist):  1.7994111719999637
+Time to reduce s3 chunk (via reductionist):  0.5874479140002222
+Time to reduce s3 chunk (via reductionist):  1.966732883000077
+Time to reduce s3 chunk (via reductionist):  0.4533286340010818
+Time to reduce s3 chunk (via reductionist):  1.9467685620002158
+Time to reduce s3 chunk (via reductionist):  2.248548243998812
+Time to reduce s3 chunk (via reductionist):  0.6674620849989878
+Time to reduce s3 chunk (via reductionist):  2.327129770997999
+Time to reduce s3 chunk (via reductionist):  0.734918784997717
+Time to reduce s3 chunk (via reductionist):  0.27327431800222257
+Time to reduce s3 chunk (via reductionist):  0.764314984997327
+Time to reduce s3 chunk (via reductionist):  2.4544951469979424
+Time to reduce s3 chunk (via reductionist):  2.575804875999893
+Time to reduce s3 chunk (via reductionist):  2.862297742998635
+Time to reduce s3 chunk (via reductionist):  0.9210655659990152
+Time to reduce s3 chunk (via reductionist):  0.9644596629987063
+Time to reduce s3 chunk (via reductionist):  0.2729420659998141
+Time to reduce s3 chunk (via reductionist):  2.9755884969999897
+Time to reduce s3 chunk (via reductionist):  1.0497898050016374
+Time to reduce s3 chunk (via reductionist):  1.0633654550001665
+Time to reduce s3 chunk (via reductionist):  1.1345464709993394
+Time to reduce s3 chunk (via reductionist):  1.068821446999209
+Time to reduce s3 chunk (via reductionist):  1.192810182001267
+Time to reduce s3 chunk (via reductionist):  1.2066327650027233
+Time to reduce s3 chunk (via reductionist):  3.0699843050024356
+Time to reduce s3 chunk (via reductionist):  1.154628099000547
+Time to reduce s3 chunk (via reductionist):  0.7814620699973602
+Time to reduce s3 chunk (via reductionist):  1.0172305769992818
+Time to reduce s3 chunk (via reductionist):  1.006822233001003
+Time to reduce s3 chunk (via reductionist):  1.0925221030011016
+Time to reduce s3 chunk (via reductionist):  3.6451364230015315
+Time to reduce s3 chunk (via reductionist):  1.1586834260015166
+Time to reduce s3 chunk (via reductionist):  3.859592752000026
+Time to reduce s3 chunk (via reductionist):  4.001801463000447
+Time to reduce s3 chunk (via reductionist):  4.024678665002284
+Time to reduce s3 chunk (via reductionist):  4.629522068997176
+Time to reduce s3 chunk (via reductionist):  4.656989144998079
+Time to reduce s3 chunk (via reductionist):  4.902857258999575
+Time to reduce s3 chunk (via reductionist):  4.721481065997068
+Time to reduce s3 chunk (via reductionist):  4.796616567000456
+Time to reduce s3 chunk (via reductionist):  4.88264062700182
+Time to reduce s3 chunk (via reductionist):  4.9712987469974905
+Time elapsed:  51.49643514499985
+Confirm slice is 100
+Result is [[[[314.5147705078125]]]]
+[User 31] Finished at 1792425426.984653765
+[User 31] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-ta_s3_active_cacheOFF_chunk/job_60620575_users_64/user_31.csv

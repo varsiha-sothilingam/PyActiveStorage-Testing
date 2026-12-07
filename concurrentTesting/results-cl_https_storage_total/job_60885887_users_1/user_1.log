@@ -1,0 +1,25 @@
+[User 1] Ready at 1792493244.127366255
+[User 1] RELEASED at 1792493244.138105936
+30 100
+Dataset loaded from https with Pyfive: https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/CMIP/MOHC/HadGEM3-GC31-LL/piControl/r1i1p1f1/Amon/ta/gn/v20190628/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Traceback (most recent call last):
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 127, in <module>
+    test_https_file(args.maxThreads[0], args.slice[0])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage-Testing/scripts/run_new_tenancy.py", line 70, in test_https_file
+    result = active[slice:slice+100,0:85,0:144,0:192]
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 324, in __getitem__
+    self.__load_nc_file()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/users/varsiha/PyActiveStorage/activestorage/active.py", line 310, in __load_nc_file
+    self.ds = nc[ncvar]
+              ~~^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/high_level.py", line 71, in __getitem__
+    return self.__getitem_lazy_control(y, noindex=False)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/users/varsiha/miniconda3/lib/python3.13/site-packages/pyfive/high_level.py", line 121, in __getitem_lazy_control
+    raise KeyError("%s not found in group" % (next_obj))
+KeyError: 'cl not found in group'
+[User 1] Finished at 1792493245.043522254
+[User 1] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-cl_https_storage_total/job_60885887_users_1/user_1.csv

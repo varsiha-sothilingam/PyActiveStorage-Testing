@@ -1,0 +1,112 @@
+[User 20] Ready at 1792488465.500963957
+[User 20] RELEASED at 1792488465.681443295
+30 100
+S3 Test file path: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc
+Target Variable: ta
+Dataset loaded from S3 with s3fs and Pyfive: bnl/ta_Amon_HadGEM3-GC31-LL_piControl_r1i1p1f1_gn_185001-194912.nc (1.2,1.6)
+Loaded dataset <HDF5 dataset "ta": shape (1200, 19, 144, 192), type "float32">
+Time to reduce s3 chunk locally:  19.097158575000094
+Time to reduce s3 chunk locally:  19.115713096000036
+Time to reduce s3 chunk locally:  0.015183656000090195
+Time to reduce s3 chunk locally:  0.015262494999888077
+Time to reduce s3 chunk locally:  0.016227393000008306
+Time to reduce s3 chunk locally:  0.01717954299988378
+Time to reduce s3 chunk locally:  0.017827603000114323
+Time to reduce s3 chunk locally:  0.018934226000055787
+Time to reduce s3 chunk locally:  0.01880454899992401
+Time to reduce s3 chunk locally:  19.165091228999927
+Time to reduce s3 chunk locally:  0.024347219999981462
+Time to reduce s3 chunk locally:  0.024786963999986256
+Time to reduce s3 chunk locally:  0.024681004000058238
+Time to reduce s3 chunk locally:  19.195925536000004
+Time to reduce s3 chunk locally:  0.02252293199990163
+Time to reduce s3 chunk locally:  0.023616253999989567
+Time to reduce s3 chunk locally:  0.027630523999960133
+Time to reduce s3 chunk locally:  0.028466346999948655
+Time to reduce s3 chunk locally:  19.240854811999952
+Time to reduce s3 chunk locally:  0.03146073399989291
+Time to reduce s3 chunk locally:  0.02824957899997571
+Time to reduce s3 chunk locally:  0.02823572800002694
+Time to reduce s3 chunk locally:  0.02825282399999196
+Time to reduce s3 chunk locally:  0.026477359999944383
+Time to reduce s3 chunk locally:  0.029826763000073697
+Time to reduce s3 chunk locally:  0.027174364000075002
+Time to reduce s3 chunk locally:  0.029604337999899144
+Time to reduce s3 chunk locally:  0.03232656299996961
+Time to reduce s3 chunk locally:  19.29607778200011
+Time to reduce s3 chunk locally:  0.03498771699992176
+Time to reduce s3 chunk locally:  0.036666213999978936
+Time to reduce s3 chunk locally:  0.03675919500005875
+Time to reduce s3 chunk locally:  0.039719581000099424
+Time to reduce s3 chunk locally:  0.04103524899983313
+Time to reduce s3 chunk locally:  19.31847129799985
+Time to reduce s3 chunk locally:  0.022947022000153083
+Time to reduce s3 chunk locally:  0.022007202000168036
+Time to reduce s3 chunk locally:  0.03787811600000168
+Time to reduce s3 chunk locally:  0.03608673799999451
+Time to reduce s3 chunk locally:  0.04145473300013691
+Time to reduce s3 chunk locally:  0.03767945599997802
+Time to reduce s3 chunk locally:  0.03408573299998352
+Time to reduce s3 chunk locally:  0.03800569899999573
+Time to reduce s3 chunk locally:  0.03925019100006466
+Time to reduce s3 chunk locally:  19.367578671000047
+Time to reduce s3 chunk locally:  19.392449020999948
+Time to reduce s3 chunk locally:  19.40172238199989
+Time to reduce s3 chunk locally:  26.497499032000178
+Time to reduce s3 chunk locally:  7.170537398000079
+Time to reduce s3 chunk locally:  0.013775656000007075
+Time to reduce s3 chunk locally:  0.013982259000158592
+Time to reduce s3 chunk locally:  0.01402616600012152
+Time to reduce s3 chunk locally:  0.015251208000108818
+Time to reduce s3 chunk locally:  0.013581131999899299
+Time to reduce s3 chunk locally:  0.014719453999987309
+Time to reduce s3 chunk locally:  0.014385098000047947
+Time to reduce s3 chunk locally:  0.013898181999820736
+Time to reduce s3 chunk locally:  0.014433270999916203
+Time to reduce s3 chunk locally:  0.013748344999839901
+Time to reduce s3 chunk locally:  0.013698400000066613
+Time to reduce s3 chunk locally:  0.01378838599998744
+Time to reduce s3 chunk locally:  0.013796508000041285
+Time to reduce s3 chunk locally:  0.014320921000035014
+Time to reduce s3 chunk locally:  0.014326310000114972
+Time to reduce s3 chunk locally:  0.0141590369998994
+Time to reduce s3 chunk locally:  0.014123271999778808
+Time to reduce s3 chunk locally:  0.014203993999899467
+Time to reduce s3 chunk locally:  0.014140848999886657
+Time to reduce s3 chunk locally:  0.014381622999962929
+Time to reduce s3 chunk locally:  0.014360711000108495
+Time to reduce s3 chunk locally:  0.014121648999889658
+Time to reduce s3 chunk locally:  0.014091635000113456
+Time to reduce s3 chunk locally:  27.935183825999957
+Time to reduce s3 chunk locally:  27.94769085400003
+Time to reduce s3 chunk locally:  27.9749091839999
+Time to reduce s3 chunk locally:  27.989334553999925
+Time to reduce s3 chunk locally:  28.016123163999964
+Time to reduce s3 chunk locally:  28.030022529000007
+Time to reduce s3 chunk locally:  28.04367448800008
+Time to reduce s3 chunk locally:  28.054798496000103
+Time to reduce s3 chunk locally:  47.1503656079999
+Time to reduce s3 chunk locally:  47.19263154300006
+Time to reduce s3 chunk locally:  47.213630659000046
+Time to reduce s3 chunk locally:  47.26656096700003
+Time to reduce s3 chunk locally:  47.28500348800003
+Time to reduce s3 chunk locally:  47.29750305500011
+Time to reduce s3 chunk locally:  47.32271867500003
+Time to reduce s3 chunk locally:  47.335131749999846
+Time to reduce s3 chunk locally:  47.34732841799996
+Time to reduce s3 chunk locally:  47.35709885899996
+Time to reduce s3 chunk locally:  55.168449911999915
+Time to reduce s3 chunk locally:  35.868385047999936
+Time to reduce s3 chunk locally:  35.88364148200003
+Time to reduce s3 chunk locally:  35.92409739100003
+Time to reduce s3 chunk locally:  35.93240008199996
+Time to reduce s3 chunk locally:  35.95166094199999
+Time to reduce s3 chunk locally:  35.93381651200002
+Time to reduce s3 chunk locally:  35.93128092799998
+Time to reduce s3 chunk locally:  40.769201059000125
+Time to reduce s3 chunk locally:  40.779634290999866
+Time elapsed:  96.64286117100005
+Confirm slice is 100
+Result is [[[[314.5147705078125]]]]
+[User 20] Finished at 1792488563.364936013
+[User 20] Result: /home/users/varsiha/PyActiveStorage-Testing/concurrentTesting/results-ta_s3_storage_chunk/job_60858452_users_32/user_20.csv
